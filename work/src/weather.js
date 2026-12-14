@@ -32,7 +32,7 @@ function tickWeather(dt){
  if(wetLayer<.003)wetLayer=0;
  if(prefs.cycle){
   watchFraction+=dt/[312,189,311,268][day];
-  if(watchFraction>=.5){watchFraction-=1;day=(day+1)%4;changeShift();bell(.28);notify(sunpresets[day].name,'The watch changes.')}
+  if(watchFraction>=.5){watchFraction-=1;day=(day+1)%4;changeShift();notify(sunpresets[day].name,'The watch changes.')}
  }
 }
 function conditions(){

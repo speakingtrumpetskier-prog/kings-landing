@@ -9,6 +9,7 @@ $assets=Join-Path $env:OUT "take$env:SLOT"
 $file=Join-Path $env:OUT "$Run.png"
 $cmd=@('--headless=new',"--user-data-dir=`"$assets`"",'--disable-background-networking','--no-first-run','--no-default-browser-check','--hide-scrollbars','--force-device-scale-factor=1','--force-color-profile=srgb',"--screenshot=`"$file`"","--window-size=$OutputWidth,$OutputHeight")
 if($Time -gt 0){$cmd+="--virtual-time-budget=$Time"}
+if($Flags -contains 'audioTest'){$cmd+='--autoplay-policy=no-user-gesture-required'}
 $cmd+=$uri
 $watch=[System.Diagnostics.Stopwatch]::StartNew()
 $proc=Start-Process -FilePath $env:EDGE -ArgumentList $cmd -WindowStyle Hidden -Wait -PassThru -RedirectStandardOutput "$env:OUT\$Run.log" -RedirectStandardError "$env:OUT\$Run.err"

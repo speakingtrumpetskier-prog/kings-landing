@@ -141,6 +141,7 @@ function sailUse(){
 }
 function startSailing(q){
  let p=player;
+ clipSound('door-creak',.258,{pan:-.418,rate:.63,len:.798,fade:.22});
  sailing={x:q.bx,z:q.bz,a:q.yaw,v:0,home:q,travel:0,auto:false};
  p.last=[q.x-q.dx*1.26,q.y,q.z-q.dz*1.26,q.yaw+PI,0];
  p.flight=false;p.pitch=-.11;p.yaw=q.yaw;p.speed=0;p.vy=0;
@@ -150,7 +151,7 @@ function startSailing(q){
 }
 function landSkiff(q){
  sailing=null;
- posAt(q.x-q.dx*1.36,q.y,q.z-q.dz*1.36,q.yaw+PI,q.post?.14:0);chime(.42);
+ posAt(q.x-q.dx*1.36,q.y,q.z-q.dz*1.36,q.yaw+PI,q.post?.14:0);clipSound('plank0',.284,{pan:.272,rate:.774});
  notify(q.post?'The sea stair':'Blackwater Quays',q.post?'Follow the switchbacks up to the postern.':'Ropes secured.')
 }
 function floatingRoom(x,z){

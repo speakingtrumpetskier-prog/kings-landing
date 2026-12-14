@@ -224,20 +224,27 @@ function waterVoice(t){
   let r=hypot(cam.x-w.x,cam.z-w.z,cam.y-2),g=(glassWatch?.63:clamp(1.33-r/99))*(1-w.avoid);
   if(g<.024)continue;
   if(young)g*=.613;
+  const pan=soundRay([w.x,2,w.z],false).pan;
   const passing=f=>(w.f-f+48)%48<mark;
   if(passing(.132)||passing(19.45)||passing(40.982)){
+   if(!clipSound('blow',.71*g,{t,pan,rate:young?1.17:.92,out:ear.field})){
    burst(t,371,.539,.234*g,.571);burst(t+.024,1748,2.029,.316*g,.771);
    burst(t+.216,3349,1.431,.231*g,.77)
+   }
   }
   if(passing(6.734)||passing(30.96)){
    let f=young?127.61:68.73;
-   reedCall(f,t,young?1.419:2.234,.071*g);
-   tone(f*2.966,t+.419,2.113,.018*g,'sine',f*1.87,.331)
+   let sounding=clipSound(young?'whale0':'whale2',.461*g,{t,pan,rate:young?1.053:.943,len:5.95,fade:.93,hz:glassWatch?4690:1850,out:ear.field});
+   reedCall(f,t,young?1.419:2.234,(sounding?.025:.071)*g,leanSound(ear.field,pan));
+   tone(f*2.966,t+.419,2.113,.018*g,'sine',f*1.87,.331,leanSound(ear.field,pan))
   }
   if(w.breach&&passing(9.58)||passing(3.871)||passing(27.88)){
+   roundSound('splash',4,.513*g,{t,pan,rate:.567,out:ear.field});
    burst(t,258,1.433,.278*g,.921);burst(t+.041,2192,2, .196*g,.714)
   }
   if(w.breach&&passing(12.119)){
+   clipSound('splash1',.692*g,{t,pan,rate:.396,out:ear.field});
+   clipSound('waves',.561*g,{t:t+.136,pan,rate:.81,len:5.144,fade:1.221,out:ear.field});
    tone(77,t,.823,.233*g,'sine',31,.033);
    burst(t,116,1.327,.473*g,.613,'lowpass');burst(t+.031,586,2.239,.482*g,.734);
    burst(t+.16,2416,3.737,.335*g,.581);burst(t+.521,1022,2.46,.314*g,.691)

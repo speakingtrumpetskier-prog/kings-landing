@@ -128,11 +128,14 @@ function echoSound(index,n,delay=0){
  if(!ac)return;
  let t=ac.currentTime+.012+delay,f=[110,164.814,220,329.627][index]*[1,1.2,1.5][n];
  let bloom=[.027,.006,.084,.008][index];
+ let open=leanSound(soundSpace,[-.67,.43,-.251,.81][index]);
+ let across=leanSound(soundSpace,[.573,-.427,.36,-.804][index]);
+ let behind=lowSound(soundSpace,1310);
  for(let j=0;j<4;j++){
   let f0=f*[1,2,3.01,index===3?4.12:5][j],w=1.53+j*.19;
-  tone(f0,t,w,.114/(j+1.2),'sine',f0,bloom);
-  tone(f0*1.008,t+.172,w,.044/(j+1.3),'sine',f0,bloom);
-  tone(f0,t+.358,w,.017/(j+1.5),'sine',f0,bloom)
+  tone(f0,t,w,.114/(j+1.2),'sine',f0,bloom,open);
+  tone(f0*1.008,t+.172,w,.044/(j+1.3),'sine',f0,bloom,across);
+  tone(f0,t+.358,w,.017/(j+1.5),'sine',f0,bloom,behind)
  }
  if(index===0)burst(t,216,.186,.08);
  if(index===2)burst(t,1809,.6,.032)

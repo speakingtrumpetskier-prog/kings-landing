@@ -27,7 +27,7 @@ function initHUD(){
  <section class="layer" id="start">
  <div class="intro">
  <div class="crest"></div>
- <div class="kicker">The Thread of Gold</div>
+ <div class="kicker">When the River Goes White</div>
  <h1>King’s<br>Landing</h1>
  <div id="titleRule"></div>
  <nav class="starts" aria-label="Start exploring">
@@ -77,12 +77,13 @@ function initHUD(){
  <div class="controls"></div>
  <p>Click in the city to look around. If your browser keeps the cursor visible, drag to look. Press Esc to release the mouse.</p>
  </div>
- <div class="settings">
+ ${mixMarkup()}
+ <div class="settings" id="prefsDesk">
  <h3 class="controlsHead">Preferences <output id="nativeSize" aria-live="polite"></output></h3>
  <label>Detail <select id="quality"><option>Light</option><option>Balanced</option><option>High</option><option>Ultra · 1440p</option></select></label>
  <label>Weather <select id="rain"><option>Fair skies</option><option>Sea mist</option><option>Rain</option></select></label>
  <label>Mouse speed <input id="sense" type="range" min=".35" max="2.2" step=".05"></label>
- <label>Volume <input id="volume" type="range" min="0" max="1" step=".05"></label>
+ <div class="volumeLine"><button id="openMix">Sound mix <i>›</i></button><input aria-label="Master volume" id="volume" type="range" min="0" max="1" step=".01"></div>
  <div id="checks"></div>
  <div class="pauseTools"><button data-act="plate">Camera · K</button><button data-act="copies">Save files</button><button data-act="time">Change light</button><button data-act="rescue">Return to safety</button><button data-act="leave">Title screen</button></div>
  </div></div><button class="primary" data-act="resume">Return to the city</button>
@@ -96,14 +97,16 @@ function initHUD(){
  $('#continue').hidden=!recall();
  for(let b of document.querySelectorAll('[data-play]'))b.querySelector('i').innerHTML=icon(b.dataset.play,21);
  $('.soundIcon').innerHTML=icon(prefs.audio?'sound':'silent',22);
- mountCamera();
- $('.soundIcon').onclick=()=>{prefs.audio=!prefs.audio;initAudio();audioLevels();$('.soundIcon').innerHTML=icon(prefs.audio?'sound':'silent',22)};
+ mountCamera();bindListening();
+ $('.soundIcon').onclick=()=>{prefs.audio=!prefs.audio;if(prefs.audio&&!prefs.volume)prefs.volume=.64;initAudio();audioLevels();$('.soundIcon').innerHTML=icon(prefs.audio?'sound':'silent',22)};
  const controls=[
- ['W A S D','Walk'],['Mouse / arrows','Look'],['Shift / X','Run / walk slowly'],['Space','Jump'],['E / click','Talk or inspect'],['M / N','Atlas / mini map'],['J','Field journal'],['F','Fly or land'],['Space / C','Rise / descend in flight'],['T / L','Change light / lantern'],['O','Change weather'],['G / Y','Horse / call your cat'],['Z','Hold to zoom'],['H / B','Hide interface / sound'],['I','Printmaker’s walks'],['R','Recover on foot'],['? / P','Pause']]
+ ['W A S D','Walk'],['Mouse / arrows','Look'],['Shift / X','Run / walk slowly'],['Space','Jump'],['E / click','Talk or inspect'],['M / N','Atlas / mini map'],['J','Field journal'],['F','Fly or land'],['Space / C','Rise / descend in flight'],['T / L','Change light / lantern'],['O','Change weather'],['G / Y','Horse / call your cat'],['Z','Hold to zoom'],['U','Whistle for an answer'],['H / B','Hide interface / sound'],['I','Printmaker’s walks'],['R','Recover on foot'],['? / P','Pause']]
  $('.controls').innerHTML=controls.map(([k,s])=>'<div><kbd>'+k+'</kbd><span>'+s+'</span></div>').join('');
  for(let [key,title] of [['audio','Sound'],['music','Music'],['head','Walking motion'],['invert','Invert look'],['auto','Adaptive resolution'],['cycle','Day and night cycle']]){
   let b=document.createElement('button');b.dataset.pref=key;b.innerHTML=title+'<span></span>';$('#checks').appendChild(b);b.onclick=()=>{
-   prefs[key]=!prefs[key];if(key==='audio'||key==='music'){initAudio();audioLevels()}if(key==='auto'&&!prefs.auto){renderScale=1;measured=0;render()}syncPrefs()
+   prefs[key]=!prefs[key];if(key==='music'&&prefs.music&&!prefs.scoreGain)prefs.scoreGain=.70;
+   if(key==='audio'&&prefs.audio&&!prefs.volume)prefs.volume=.64;
+   if(key==='audio'||key==='music'){initAudio();audioLevels()}if(key==='auto'&&!prefs.auto){renderScale=1;measured=0;render()}syncPrefs()
   }
  }
  $('#volume').oninput=e=>{prefs.volume=Number(e.target.value);prefs.audio=prefs.volume>0;initAudio();audioLevels();syncPrefs()};
@@ -131,7 +134,7 @@ function initHUD(){
    case 'rescue':resetPlayer();resumeGame();break;
    case 'leave':remember();closeDream(true);if(mount)stepDown(true);$('#continue').hidden=!recall();$('.soundIcon').innerHTML=icon(prefs.audio?'sound':'silent');setMode('start');startEpoch=0;activeSeat=false;sailing=null;pocket=null;break;
    case 'recenter':chartView.x=player.x;chartView.z=player.z;chartView.zoom=max(1.8,chartView.zoom);drawChart();break;
-   case 'visit':visitSite(selected);targetSite=null;resumeGame();chime(.62);break;
+   case 'visit':visitSite(selected);targetSite=null;resumeGame();clipSound('book-place',.188,{pan:-.24,rate:.84});break;
    case 'mark':mapTarget(targetSite===selected?null:selected);resumeGame();break
   }
  });
@@ -174,7 +177,7 @@ function begin(k,testing=false){
  targetSite=null;showHud=true;
  if(hasSave&&k==='continue'&&printActive())followPress(printActive(),true);else if(hasSave)followPress(null);
  startEpoch=performance.now()||1;day=day%4;hintAt=time+8.56;zoneAt=time+3;setMode('walk',!testing);updateHUD(true);
- if(!testing)bell(.35)
+ if(!testing)tickAudio()
 }
 function notify(title,sub=''){
  if(!$('#toast'))return;
@@ -210,6 +213,13 @@ function drawCompass(){
   let d=sailing.course,rel=angular(atan2(d.x-player.x,player.z-d.z)-player.yaw),x=clamp(rel*146,-180,180);
   c.fillStyle='#ffda76';path2(c,[[x-6,27],[x+6,27],[x,37]]);c.fill();
   $('#compassText').textContent=(rel<-.8?'‹  ':'')+(sailing.home.post?'Long pier':'Sea stair')+(rel>.8?'  ›':'')
+ }else if(showRiverBearing()){
+  let o=fogTarget(),dx=o.x-player.x,dz=o.z-player.z;
+  let a=angular(atan2(dx,-dz)-cam.yaw),x=clamp(a*146,-177,177);
+  // An open lozenge moves as the player turns. Resume wayfinding after the call.
+  c.strokeStyle='#afe9d4';c.lineWidth=1.73;c.beginPath();
+  c.moveTo(x-5,30);c.lineTo(x,24);c.lineTo(x+5,30);c.lineTo(x,36);c.closePath();c.stroke();
+  $('#compassText').textContent=o.name+'   ·   '+fogBearing(o)+'   ·   '+round(fogDistance(o))+' m'
  }else if(targetSite){
   let guide=lookAhead||targetSite,dx=guide.x-player.x,dz=guide.z-player.z,rel=angular(atan2(dx,-dz)-player.yaw),x=clamp(rel*146,-180,180);
   c.save();c.translate(x,30);c.rotate(PI*.25);c.strokeStyle='#fce3a5';c.fillStyle='#af6322';c.fillRect(-4,-4,8,8);c.strokeRect(-4,-4,8,8);c.restore();
@@ -259,7 +269,8 @@ function updateHUD(force=false){
   $('#tip').textContent='Steer through seven lanterns. Follow the gold mark or choose your own course.';
   $('#flight').textContent=pocket.auto?'W A S D   Take the tiller':'W S   Row    ·    A D   Turn    ·    V   Pilot';
  }
- withinEarshot();tailsHud();proofCue();growHud();
+ if(!unlocks.riverCall&&time<hintAt&&canCallMarket()&&!matchMedia('(pointer:coarse)').matches)$('#tip').textContent='W A S D   Walk      ·      E   Talk      ·      U   Whistle for a reply';
+ returningCall();withinEarshot();tailsHud();proofCue();growHud();
  if(stitch){
   $('#reticle').style.visibility='hidden';$('#tip').style.opacity='0';
   if(stitch.out>=0||stitch.clock<1.916)$('#interaction').style.opacity='0'
@@ -274,6 +285,7 @@ function menuView(elapsed){
 function frame(ms){
  let delta=(ms-tNow)*.001;const dt=clamp(delta,.001,.08);tNow=ms;
  if(mode==='measure'&&!document.hidden)roundFrame(dt);
+ if(mode==='pause'&&listeningPage)listenPreview(ms);
  if(mode==='inlay'&&!document.hidden)carvingFrame(dt);
  if(mode==='plate'&&!document.hidden)frameLens(dt);
  if(mode==='vows'&&!document.hidden)vowsFrame(dt);
@@ -308,5 +320,6 @@ function frame(ms){
 }
 function enterApp(){
  beginFitting();
- initHUD();setMode('start');menuView(0);render();tNow=performance.now();requestAnimationFrame(frame)
+ initHUD();setMode('start');menuView(0);render();tNow=performance.now();requestAnimationFrame(frame);
+ if(prefs.audio)setTimeout(()=>prepareBanks(null),190)
 }

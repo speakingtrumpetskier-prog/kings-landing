@@ -1,11 +1,11 @@
-King’s Landing  /  The Thread of Gold
-Release build SHA-256  eb68ae5a72993e16a9ed9576fd87f5fde04ebc2a7d1a1675e05b8e6b1e3899f9
+King’s Landing  /  By Ear
+Release build SHA-256  815d0f7c6ee01e1b43ce9deca682fbe85a7c4bb4c1e020bf7571c1561c744f4c
 
 node work/audit.cjs grid full directory
 
-layout 0.374s
-landmarks 5.604s
-geometry 7.292s
+layout 0.299s
+landmarks 3.474s
+geometry 4.555s
 {
   homes: 881,
   residents: 1158,
@@ -19,10 +19,10 @@ geometry 7.292s
 occupants inside obstacles []
 Jump rise, run (m) 0.5582526041666667 3.7715208333333337 required jumps: 0
 501 residents displaced after 36s
-walk 10.836s
+walk 6.547s
 Reachable ground area 292992.75
 Home centres disconnected 0 []
-grid 12.223s
+grid 7.304s
 Walked city walls in both directions 1479 m 39 watchtowers
 Neighbour introductions 2073 stories 24
 Door and street walks 920 issues 0
@@ -49,7 +49,7 @@ Raven flight 859 positions 0 contacts []
 Procession: 1094 camera positions, 2188 footsteps checked
 Dragon flight 6430 positions 220450 roof checks, minimum margin 2.62 m, altitude range 39 150
 Gilt Carp 311 m, 47052 performer positions
-full 44.669s
+full 26.873s
 Drowned Bell & Sevenpenny Sea 3038 helm positions, 0 contacts
 Loft stairs 7 and clearance samples with low bone vertices 0
 via gallery 226
@@ -72,3 +72,7 @@ Night gardener, 8 flights, 8330 samples, two manual routes. Min eye gap 1.015 fl
 Merlon, 881 roofs, 16 curtain sections, 1550 camera checks, all five registered cuts
 The wrong bow 8 figures 9552 frames, spacing 0.992 camera 0.992 angular speed 1.61
 Passed
+
+node work/test-acoustic-map.cjs
+
+Bronze Gate passed 356 positions, events per road [ 617, 628 ]

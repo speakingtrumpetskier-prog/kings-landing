@@ -134,7 +134,7 @@ function crankTide(sound){
 function tidePage(entry){
  entry('The Glass Tide',unlocks.glassTide?'The crank is ready for another turn. Try looking up from the floor of the Great Hall.':'Climb the Glaziers’ Stair by the Royal Kitchens. Follow the line of pipes at the head of the stairs.','Mark the loft',()=>markFromStory('The High Loft'))
 }
-function reedCall(f,t,len,strength){
+function reedCall(f,t,len,strength,out=soundSpace){
  if(!ac)return;
  // Sliding formants, slightly split partials and a long decaying tail.
  for(let i=1;i<5;i++){
@@ -146,7 +146,7 @@ function reedCall(f,t,len,strength){
   let gain=amp.gain;
   gain.setValueAtTime(.00001,t);gain.linearRampToValueAtTime(strength/(i*i),t+len*.195);
   gain.setTargetAtTime(.000022,t+len*.447,len*.102);
-  o.connect(amp);amp.connect(soundSpace);o.start(t);o.stop(t+len)
+  o.connect(amp);amp.connect(out);o.start(t);o.stop(t+len)
  }
 }
 function tideMusic(now){
@@ -156,13 +156,16 @@ function tideMusic(now){
   songCue=j;
   let t=now+.049;
   if(!prefs.music)return false;
-  if([1,30,42,64,81,105,119].includes(j))reedCall(j===42||j===81?110:73.42,t,6.27,.208*vol);
+  if([1,30,42,64,81,105,119].includes(j))reedCall(j===42||j===81?110:73.42,t,6.27,.146*vol,ear.live);
   let beat=j%16,bar=floor(j/16);
   let bass=[38,41,35,31,38,43,41,38,38][bar];
-  if(beat===0||beat===9)tone(440*pow(2,(bass-69)/12),t,3.297,.101*vol,'triangle',440*pow(2,(bass-69)/12),.37);
+  if(beat===0||beat===9){
+   if(ear.buf.players)playedNote('viol',bass,t,4.341,.251*vol,-.28,ear.live);
+   else tone(440*pow(2,(bass-69)/12),t,3.297,.101*vol,'triangle',440*pow(2,(bass-69)/12),.37,ear.live)
+  }
   let phrase=[[62,0,64,65,0,69,0,0,67,0,65,0,62,0,0,0],[57,0,62,0,65,0,0,67,69,0,74,0,72,0,69,0],[77,76,0,74,0,69,67,0,0,65,62,0,0,0,64,65]][bar%3][beat];
   if(phrase&&j<126)pluck(phrase,t,.111*vol,1.327);
-  if(j%4===3&&j<115)burst(t,511,.191,.024*vol)
+  if(j%4===3&&j<115)clipSound('logdrum'+(j%8===3?0:2),.128*vol,{t,pan:.294,rate:.89,out:ear.live})
  }
  return true
 }

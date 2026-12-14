@@ -1,0 +1,964 @@
+{
+ "bass2": {
+  "file": "bass2.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/bass/2.webm",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, pizzicato contrabass",
+  "midi": 34,
+  "tune": 7,
+  "sha256": "bb4ab9c9577393b023d409b6e06262f19c483c5e24a14f13d8c02c20733ceba2"
+ },
+ "bass4": {
+  "file": "bass4.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/bass/4.webm",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, pizzicato contrabass",
+  "midi": 38,
+  "tune": -46,
+  "sha256": "691587823aec1c1cade09d94c9aed26e2bcb66dcf2692d39d2b065cc06cdf204"
+ },
+ "bass6": {
+  "file": "bass6.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/bass/6.webm",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, pizzicato contrabass",
+  "midi": 42,
+  "tune": 0,
+  "sha256": "60942c921cb3618d0141f9f0385c111b66ca02e3893d9c9f5e041b0c73c0c48e"
+ },
+ "bass8": {
+  "file": "bass8.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/bass/8.webm",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, pizzicato contrabass",
+  "midi": 49,
+  "tune": 0,
+  "sha256": "6a25c2007a22a9b4fcfccac74fb6fce9a3beacf654abbbcc348dfe830c8e0e5a"
+ },
+ "birds_dawn": {
+  "file": "birds_dawn.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/birds_dawn.ogg",
+  "credit": "- **birds_dawn** — resaural · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/resaural/sounds/634511/)",
+  "sha256": "924f47467bf4f68f06f7814d7d75f21d40a41d929b5d2678f49fcf0f065ec69f"
+ },
+ "birds": {
+  "file": "birds.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/birds.ogg",
+  "credit": "| `birds.ogg` | [Ambient Bird Sounds](https://opengameart.org/content/ambient-bird-sounds) | isaiah658 | CC0 1.0 |",
+  "sha256": "359e4e3f9da9d75aac64cede511c7e3ef8b461f9d9f8c230f8f80e44c4b3e35f"
+ },
+ "blow": {
+  "file": "blow.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/whale_blow/Humpback_whale_wheezeblow_00.mp3",
+  "credit": "| Humpback_whale_wheezeblow_00.mp3 | Humpback whale wheezeblow.ogg | Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:Humpback_whale_wheezeblow.ogg |",
+  "sha256": "8c158a07dfeefca86b3a32ee3dfee68091d6233873f94b22b4d7e24ee55174bc"
+ },
+ "board0": {
+  "file": "board0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wood_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wood_01.ogg",
+  "sha256": "52465eeb853a8fa3cd9f4e218dc0b28bdcb3bb52da72f5bece5d47cae2523a20"
+ },
+ "board1": {
+  "file": "board1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wood_02.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wood_02.ogg",
+  "sha256": "e6c35ceaabd50775ba222d8c9566e807b876debf066443626a0a4906849982d4"
+ },
+ "board2": {
+  "file": "board2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wood_03.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wood_03.ogg",
+  "sha256": "c02fd155ca74ece4e5c9992f1d48c615bc768b0a8c712423d7091bc0f1207d4c"
+ },
+ "board3": {
+  "file": "board3.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wood_04.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wood_04.ogg",
+  "sha256": "d229d313dc89c5c1d337f2f348d75822695530832fd10469595a3d37c53118ab"
+ },
+ "book-flip": {
+  "file": "book-flip.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/book-flip.wav",
+  "credit": "Kenney · | `book-flip.wav` | `kenney/rpg-audio/bookFlip2.ogg` | 0.40 s |",
+  "sha256": "cf9da2d02ab60ea1324812a838dc49a254c6bc797cb7d8c8b9d9971b1874eb9f"
+ },
+ "book-place": {
+  "file": "book-place.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/book-place.wav",
+  "credit": "Kenney · | `book-place.wav` | `kenney/rpg-audio/bookPlace1.ogg` | 0.25 s |",
+  "sha256": "d86de4743876a01cef45422ce6ace590c91bd63b1b39ced34a9151af87c33b50"
+ },
+ "bubble0": {
+  "file": "bubble0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/bubble_02.ogg",
+  "credit": "lavender-cc0-sounds / 40-cc0-water-splash-slime-sfx / bubble_02.ogg",
+  "sha256": "7992a1a4637ea727b177b3edbc086ec280167d67a8fad010bb8fb58893b2e2f2"
+ },
+ "bubble1": {
+  "file": "bubble1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/bubble_03.ogg",
+  "credit": "lavender-cc0-sounds / 40-cc0-water-splash-slime-sfx / bubble_03.ogg",
+  "sha256": "6189106305ab917f1a260b66a74380ed7d6e5be0fb4f5eba3ac93aeb89d9b7ca"
+ },
+ "cafe": {
+  "file": "cafe.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/cafe.ogg",
+  "credit": "- **cafe** — arpeggio1980 · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/arpeggio1980/sounds/437461/)",
+  "sha256": "8bb14d8a800a517564347833cd47b9e053f2db65b17066591a5ff8277195c348"
+ },
+ "cat0": {
+  "file": "cat0.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Food Time 11.wav",
+  "credit": "lavender-cc0-sounds / Micro Pack - Cat Meows / Cat Meows - Food Time 11.wav",
+  "sha256": "d5fd996385d3b3795fe483f3d0ae8f4668b663539bb9a0d1792572cd6c02d689"
+ },
+ "cat1": {
+  "file": "cat1.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Food Time 12.wav",
+  "credit": "lavender-cc0-sounds / Micro Pack - Cat Meows / Cat Meows - Food Time 12.wav",
+  "sha256": "1645e601bb5f569d30982f55b6bd237fe69e6e27c7c4c5e770e58dede7899899"
+ },
+ "cat2": {
+  "file": "cat2.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Food Time 7.wav",
+  "credit": "lavender-cc0-sounds / Micro Pack - Cat Meows / Cat Meows - Food Time 7.wav",
+  "sha256": "f4db5a13f5fb344bf7034e73eca5b82974ef936b21b712db41576b6fa50f3d6a"
+ },
+ "cat3": {
+  "file": "cat3.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/Micro Pack - Cat Meows/Cat Meows - Tiny Tito.wav",
+  "credit": "lavender-cc0-sounds / Micro Pack - Cat Meows / Cat Meows - Tiny Tito.wav",
+  "sha256": "ddfb3f26b45537c7ad73c411cd13105ae88033b78d898e2c748681b32b3ed5a7"
+ },
+ "cave": {
+  "file": "cave.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/cave.ogg",
+  "credit": "| `cave.ogg` | [Loopable Dungeon Ambience](https://opengameart.org/content/loopable-dungeon-ambience) | JaggedStone | CC0 1.0 |",
+  "sha256": "7843860bd0cd98cb83eedbedd5828ae9e20a91025dc79ed2f17c0028b60066d7"
+ },
+ "cicadas": {
+  "file": "cicadas.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/cicadas.ogg",
+  "credit": "| `cicadas.ogg` | [Chorus Cicada singing](https://commons.wikimedia.org/wiki/File:Chorus_Cicada_singing.ogg) | Siobhan Leachman (Ambrosia10) | CC0 1.0 |",
+  "sha256": "502e543d675922c606607bbddb991260309f021d84ae957f75314cd38b4038bd"
+ },
+ "cloth-1": {
+  "file": "cloth-1.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/cloth-1.wav",
+  "credit": "Kenney · | `cloth-1.wav` | `kenney/rpg-audio/cloth1.ogg` | 0.58 s |",
+  "sha256": "a636fafaffa63b8735c0f5b22c9b006f5d7e383f58bf0561390e0bd5edf0c93f"
+ },
+ "cloth-2": {
+  "file": "cloth-2.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/cloth-2.wav",
+  "credit": "Kenney · | `cloth-2.wav` | `kenney/rpg-audio/cloth2.ogg` | 0.35 s |",
+  "sha256": "9e00b94d3ce0c2230a9c134af3153e27cca6fefb34acb0cf202fc5adae85059e"
+ },
+ "crack0": {
+  "file": "crack0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_cracking_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / wood_cracking_01.ogg",
+  "sha256": "ee00fa26ec72a2bd05adc71a4edf6627db2adedc6f0416ef6788c4790c1d2724"
+ },
+ "crack1": {
+  "file": "crack1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_cracking_03.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / wood_cracking_03.ogg",
+  "sha256": "9d0a3e8ee99fbf4e83472fcc26a48f834a6ac01c60769b9712e93f1e2a7f3116"
+ },
+ "crickets": {
+  "file": "crickets.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/crickets.ogg",
+  "credit": "- **crickets** — felixblume · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/felixblume/sounds/479041/)",
+  "sha256": "22b8a0eb03c5fa20460da891a908e4db281700ca352228bc9dccb7bb3add2845"
+ },
+ "crowd": {
+  "file": "crowd.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/crowd.ogg",
+  "credit": "- **crowd** — psykophobia · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/psykophobia/sounds/608996/)",
+  "sha256": "0147682b3edbcdeeec408d6dd51c105ed711bbb385d45a75351230989b756cf0"
+ },
+ "dice-throw-1": {
+  "file": "dice-throw-1.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/dice-throw-1.wav",
+  "credit": "Kenney · | `dice-throw-1.wav` | `kenney/casino-audio/dice-throw-1.ogg` | 0.60 s |",
+  "sha256": "9c61190f6116fbe33736b51f02b42b9ad302462e59c4742f859b9c1440f9f125"
+ },
+ "door-close-1": {
+  "file": "door-close-1.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/door-close-1.wav",
+  "credit": "Kenney · | `door-close-1.wav` | `kenney/rpg-audio/doorClose_1.ogg` | 0.66 s |",
+  "sha256": "417acff2d6a3f3a41f3aa64d88043ca41525459f44167de8497c2f27627c2a8e"
+ },
+ "door-creak": {
+  "file": "door-creak.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/door-creak.wav",
+  "credit": "Kenney · | `door-creak.wav` | `kenney/rpg-audio/creak2.ogg` | 0.82 s |",
+  "sha256": "0a2d86123ae14ddb417c8ea82831ec94395d0b5937a426f023afb20273fc4204"
+ },
+ "drip0": {
+  "file": "drip0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/redeclipse-ambience/water_drops.ogg",
+  "credit": "redeclipse-ambience / water_drops.ogg",
+  "sha256": "6fec0bbf4a706130ffdcaac05be1347da22e3cbfc00594fcdf05fce659858feb"
+ },
+ "duck0": {
+  "file": "duck0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_wood_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_wood_000.ogg",
+  "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e"
+ },
+ "duck1": {
+  "file": "duck1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_wood_001.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_wood_001.ogg",
+  "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462"
+ },
+ "duck2": {
+  "file": "duck2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_wood_002.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_wood_002.ogg",
+  "sha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd"
+ },
+ "earth0": {
+  "file": "earth0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_01.ogg",
+  "sha256": "007a96c62d6c335df0d292bdc5cf44fef768b7e2f14378759d03673be6be7ec6"
+ },
+ "earth1": {
+  "file": "earth1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_02.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_02.ogg",
+  "sha256": "8b478a7245bbe358fcddaa5047f8f4e29c8eca52ff79c25d489b5f378747228c"
+ },
+ "fire": {
+  "file": "fire.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/fire.ogg",
+  "credit": "| `fire.ogg` | [Fireplace Sound loop](https://opengameart.org/content/fireplace-sound-loop) | PagDev | CC0 1.0 |",
+  "sha256": "38c59969bd4fe3483c7604fdc6029f02736b4169f1a4b5346767a517679eb452"
+ },
+ "forest": {
+  "file": "forest.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/forest.ogg",
+  "credit": "| `forest.ogg` | [Forest Ambience](https://opengameart.org/content/forest-ambience) | TinyWorlds | CC0 1.0 |",
+  "sha256": "8297a7c57dfeb20ed8d7a66246b580915aa8157c00b5a646017df5bf118cd035"
+ },
+ "forge0": {
+  "file": "forge0.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/stargate-sample-pack/sgossner/VCSO-2-CE/Percussion/Anvil_Hit1_v1_Sum.wav",
+  "credit": "stargate-sample-pack / sgossner / VCSO-2-CE / Percussion / Anvil_Hit1_v1_Sum.wav",
+  "sha256": "0664753c4388899873f666afaf95cd34c8e2e4ad9c2013fccf6487ba9e146cbe"
+ },
+ "forge1": {
+  "file": "forge1.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/stargate-sample-pack/sgossner/VCSO-2-CE/Percussion/Anvil_Hit1_v2_Sum.wav",
+  "credit": "stargate-sample-pack / sgossner / VCSO-2-CE / Percussion / Anvil_Hit1_v2_Sum.wav",
+  "sha256": "dfef593c86cb8ce18ee38b249dffc07f7c5ebb176ec827530bb3f80ce5aaec7d"
+ },
+ "forge2": {
+  "file": "forge2.wav",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/stargate-sample-pack/karoryfer/percussion/jewelers_anvil.wav",
+  "credit": "stargate-sample-pack / karoryfer / percussion / jewelers_anvil.wav",
+  "sha256": "06fc142c9256a0b832f7c5c8f0ed1e03afb95e1db01920a489e1eaa93debd497"
+ },
+ "framedrum0": {
+  "file": "framedrum0.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/framedrum/0.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "4a46fd3e9b27eaf338f1b4b068f925cc8d984beb5662b2932c63adf37fabb364"
+ },
+ "framedrum1": {
+  "file": "framedrum1.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/framedrum/1.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "778fcaafde8255e5beb88afa24929460d34962a500bfc9a1e8af5eb4cc13da33"
+ },
+ "framedrum2": {
+  "file": "framedrum2.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/framedrum/2.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "f45f89067142e93a6efa7a97a3eb63d0ec6fab1a62cd7f0d1c26d4a98903d9e1"
+ },
+ "framedrum3": {
+  "file": "framedrum3.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/framedrum/3.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "19383ea14bd6ed2c9799a9fa6bae71ee2eda4c45a64ec052c1087755e495c066"
+ },
+ "glass": {
+  "file": "glass.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/glass-clink.wav",
+  "credit": "Kenney · | `glass-clink.wav` | `kenney/impact-sounds/impactGlass_medium_001.ogg` | 0.43 s |",
+  "sha256": "29d5c1e5248c13e92c5a3b850663c7eb8fc90deaa43ac6a85c0b042804c2fad9"
+ },
+ "grass": {
+  "file": "grass.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/grass.ogg",
+  "credit": "| `grass.ogg` | [Fantozzi's Footsteps (Grass/Sand & Stone)](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone) (`Fantozzi-SandL1`, mono Vorbis ~q5) | Fantozzi (submitted by qubodup) | CC0 1.0 |",
+  "sha256": "f2ef6fd846be7c64eccca4811440a8739f80da6d0da110674b42379866270b6a"
+ },
+ "guitar0": {
+  "file": "guitar0.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/0.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 38,
+  "tune": 17,
+  "sha256": "1bce0d4ccd1c3974d10072274b4db611f9221fd98880b9fa2451d142cd774d2a"
+ },
+ "guitar2": {
+  "file": "guitar2.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/2.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 45,
+  "tune": 0,
+  "sha256": "5ba8fee7ab4e5afc9409bf4003651a1570beac375289201edb0adb1ce37fd165"
+ },
+ "guitar4": {
+  "file": "guitar4.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/4.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 52,
+  "tune": 7,
+  "sha256": "f09f52db5aeffb6aa6a3b7cf8105fc8e9b6a8fc08bf3bfe2609c2e56215380d8"
+ },
+ "guitar5": {
+  "file": "guitar5.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/5.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 55,
+  "tune": 4,
+  "sha256": "55da139c191d2d17aa22b4046c5bef66339ac88d14b9dc4312c00bc25aa2a0cd"
+ },
+ "guitar6": {
+  "file": "guitar6.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/6.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 59,
+  "tune": 8,
+  "sha256": "a5bb983a7e147f9f7daecf518658797cfc85423bc9a9078cbb2f731766a163f8"
+ },
+ "guitar7": {
+  "file": "guitar7.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/7.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 62,
+  "tune": 8,
+  "sha256": "6e9765873cad5ac2eb4ef442396acbcd3680f1d35180ad17e0ef053e4bb6e7d8"
+ },
+ "guitar8": {
+  "file": "guitar8.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/guitar/8.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 66,
+  "tune": 7,
+  "sha256": "4a3aa467a6333e2028e4f265a2a8ef1f39154b23c57532b8d709c8afeed647e3"
+ },
+ "gull0": {
+  "file": "gull0.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/gull/744592.mp3",
+  "credit": "| 744592.mp3 | Herring Gull passing over roof | genghisattenborough | CC0 1.0 | https://freesound.org/people/genghisattenborough/sounds/744592/ |",
+  "sha256": "d498ef9a76f3307e8f772decb667c8ddc143b102f2745fe65944af8312feff06"
+ },
+ "gull1": {
+  "file": "gull1.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/gull/75195.mp3",
+  "credit": "| 75195.mp3 | Seagull trill and whine.wav | nigelcoop | CC0 1.0 | https://freesound.org/people/nigelcoop/sounds/75195/ |",
+  "sha256": "50b6778fad42f3bcbcc45da4f991ebd6308a002cc2957b88b2499878b17decac"
+ },
+ "gull2": {
+  "file": "gull2.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/gull/510917.mp3",
+  "credit": "| 510917.mp3 | Seagulls_short.wav | Lydmakeren | CC0 1.0 | https://freesound.org/people/Lydmakeren/sounds/510917/ |",
+  "sha256": "3fb7d41d1c22c21fd5513e337e84a841b9a0c370e38f83e57df8089002460619"
+ },
+ "gull4": {
+  "file": "gull4.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/gull/166703.mp3",
+  "credit": "| 166703.mp3 | sea gulls.wav | Snapper4298 | CC0 1.0 | https://freesound.org/people/Snapper4298/sounds/166703/ |",
+  "sha256": "938134d262eaa8345e5c686500568d17ee0a7787e34471559126b31452cf219a"
+ },
+ "hoof1": {
+  "file": "hoof1.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/hoof-1.ogg",
+  "credit": "craigsmith, https://freesound.org/s/481917/",
+  "sha256": "75052e496ed3630701ce7b434a8ba1fcd12cea32bfab3d8bc0952e55f311fd5c"
+ },
+ "hoof2": {
+  "file": "hoof2.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/hoof-2.ogg",
+  "credit": "craigsmith, https://freesound.org/s/481917/",
+  "sha256": "3e471b56d63f43a5f6349264041ad0c9e944c7cce7bd6ae534446440b0c1ea41"
+ },
+ "hoof3": {
+  "file": "hoof3.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/hoof-3.ogg",
+  "credit": "craigsmith, https://freesound.org/s/481917/",
+  "sha256": "d93ff2b932993b5e734f1c207b02a89f1f1515fdafd46ed9d8685ead233be0bb"
+ },
+ "hoof4": {
+  "file": "hoof4.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/hoof-4.ogg",
+  "credit": "craigsmith, https://freesound.org/s/481917/",
+  "sha256": "d596a7388859ee304e01a3dd873a568d1e0dd0e68a1c829af696d7641bec6cc2"
+ },
+ "hoof5": {
+  "file": "hoof5.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/hoof-5.ogg",
+  "credit": "craigsmith, https://freesound.org/s/481917/",
+  "sha256": "9c4eff920f11ebc6f399641070397825e1280fc5699d3c7f01c1c62877aaf074"
+ },
+ "hoof6": {
+  "file": "hoof6.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/hoof-6.ogg",
+  "credit": "craigsmith, https://freesound.org/s/481917/",
+  "sha256": "1ca4db894b63f8de5f6c4aa4fa8e643ddaf374f9a98232f52d84b85ec2c5c83d"
+ },
+ "kitchen": {
+  "file": "kitchen.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/kitchen.ogg",
+  "credit": "- **kitchen** — cyoung510 · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/s/535534/)",
+  "sha256": "fa444f7c504199db9f8e4a8b4f466e236e9e06ceb9bfed68262ed69c4713e224"
+ },
+ "leaf0": {
+  "file": "leaf0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_grass_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_grass_000.ogg",
+  "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f"
+ },
+ "leaf1": {
+  "file": "leaf1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_grass_001.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_grass_001.ogg",
+  "sha256": "fb28781bd22b2eefdc14077f1adf5c94d7fe9c3a130194633b55f3e0d39d9f04"
+ },
+ "leaf2": {
+  "file": "leaf2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_grass_003.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_grass_003.ogg",
+  "sha256": "0546e1d8ab2def714425701a18bd34c5ee2794b12e858e5b595aabcf38a34137"
+ },
+ "logdrum0": {
+  "file": "logdrum0.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/logdrum/0.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "026d4e70dfcbabbce22c89cd5c2551926203cea130d4be69a56c7c577c73a037"
+ },
+ "logdrum2": {
+  "file": "logdrum2.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/logdrum/2.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "05c6dfe3797fc6b9b4db471792e32cf0b5746db9c87fffd9259bc65138908344"
+ },
+ "metal-clang": {
+  "file": "metal-clang.wav",
+  "repo": "receptron/jinglescript",
+  "path": "samples/sfx/metal-clang.wav",
+  "credit": "Kenney · | `metal-clang.wav` | `kenney/impact-sounds/impactMetal_light_003.ogg` | 0.40 s |",
+  "sha256": "089d285b59392e07ba2d995bbd34b7e12cc90cbb0335f4c19f3e5ebd199b32e7"
+ },
+ "plank0": {
+  "file": "plank0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactPlank_medium_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactPlank_medium_000.ogg",
+  "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f"
+ },
+ "pot0": {
+  "file": "pot0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactPlate_heavy_002.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactPlate_heavy_002.ogg",
+  "sha256": "b0cab75d1befa32b4cf215d8ee7e1c400a39182e8b105963b8e310f825b198a1"
+ },
+ "pot1": {
+  "file": "pot1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactPlate_light_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactPlate_light_000.ogg",
+  "sha256": "6e797cf8a5bfc52d7ed5eb47c227974c1cf2a674954fec5b539cea7d62c7282c"
+ },
+ "pot2": {
+  "file": "pot2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactPlate_medium_003.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactPlate_medium_003.ogg",
+  "sha256": "964c5fcfb91e7710e2af25c2243c8b7160756b223b0984bacc9eb25bfeea057b"
+ },
+ "puddle0": {
+  "file": "puddle0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wet_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wet_01.ogg",
+  "sha256": "c2663b62fc7239972c044719b95daec4004976fc9bd0a1678c06170d99a3d408"
+ },
+ "puddle1": {
+  "file": "puddle1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wet_02.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wet_02.ogg",
+  "sha256": "b2cfbdd75ee970dcb68cc157fec818eda2f5802989b0da684aa67817cb914b52"
+ },
+ "puddle2": {
+  "file": "puddle2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-cc0-sfx-2/sfx100v2_footstep_wet_03.ogg",
+  "credit": "lavender-cc0-sounds / 100-cc0-sfx-2 / sfx100v2_footstep_wet_03.ogg",
+  "sha256": "4d475dd54d72a862cb72fcff4d1970161e619352f500f8b75755a2f5e987513e"
+ },
+ "rag0": {
+  "file": "rag0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_carpet_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_carpet_000.ogg",
+  "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330"
+ },
+ "rag1": {
+  "file": "rag1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_carpet_001.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_carpet_001.ogg",
+  "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781"
+ },
+ "rag2": {
+  "file": "rag2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_carpet_003.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_carpet_003.ogg",
+  "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c"
+ },
+ "rain": {
+  "file": "rain.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/rain.ogg",
+  "credit": "| `rain.ogg` | [Rain (loopable)](https://opengameart.org/content/rain-loopable) | Ylmir | CC0 1.0 |",
+  "sha256": "204bbdba67bd69f744bbb07d81155d0ee775960b979abd0a9b662b23dbc124fd"
+ },
+ "rainlight": {
+  "file": "rainlight.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/rain_light/167034.mp3",
+  "credit": "| 167034.mp3 | Light Rain | soundrecorder7 | CC0 1.0 | https://freesound.org/people/soundrecorder7/sounds/167034/ |",
+  "sha256": "e842bf3c2d48556b0f35853300e5771ed6ebfdf759282406f45810a690a2db82"
+ },
+ "rainpan": {
+  "file": "rainpan.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/rain_water/bsb1290.mp3",
+  "credit": "| bsb1290.mp3 | BigSoundBank #1290 | Joseph SARDIN | CC0 1.0 | https://bigsoundbank.com/ |",
+  "sha256": "c22dd84822d34dc58d6707dcfe4fdc287ef1328e3c7aa6f215f1e4c665297748"
+ },
+ "recorder0": {
+  "file": "recorder0.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/0.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 53,
+  "tune": 8,
+  "sha256": "fb74e57b6ee36f2ea4ad809900be5966824ddaff236d177fd92433b297727c3e"
+ },
+ "recorder1": {
+  "file": "recorder1.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/1.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 56,
+  "tune": -8,
+  "sha256": "8128f38e4193b750cde48fc445b05c1dd8c5a5079abc09bf998f1dab5a7da842"
+ },
+ "recorder2": {
+  "file": "recorder2.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/2.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 60,
+  "tune": -8,
+  "sha256": "d08c4608a68a01b293aa9fa6c9dc8deb7812782ee7d643d3fa3c391ecc47cdc1"
+ },
+ "recorder3": {
+  "file": "recorder3.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/3.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 64,
+  "tune": 1,
+  "sha256": "84dc548fde3d15ac1dda18ebf35358e540ee14203246ab38eae917c163012dfe"
+ },
+ "recorder4": {
+  "file": "recorder4.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/4.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 68,
+  "tune": 4,
+  "sha256": "9d4240c7308af12341499d463ff679313b754c581cf0b9c10a22e0acd50f46cf"
+ },
+ "recorder5": {
+  "file": "recorder5.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/5.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 72,
+  "tune": -3,
+  "sha256": "a297635a1d1a7758c5a4cca802bcc5065ce1cfe7ff9868f73787b092ff629454"
+ },
+ "recorder6": {
+  "file": "recorder6.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/recorder/6.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "midi": 76,
+  "tune": 5,
+  "sha256": "b0218111a4f5aa074abe52916f74bd214b7ea7261d7a62ff22ee6a255028db88"
+ },
+ "shaker0": {
+  "file": "shaker0.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/shaker/0.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "cf2ad1c523e9edb57886a671947d2b6cb9c2156c13e40ff800fd03e5d045724a"
+ },
+ "shaker3": {
+  "file": "shaker3.webm",
+  "repo": "barmoshe/biome-synth",
+  "path": "public/samples/shaker/3.webm",
+  "credit": "Sam Gossner, Versilian Community Sample Library",
+  "sha256": "f9b2c68c582451fc4cad6a0ca1d6a17398309c5c631aa13453fd87f6976434da"
+ },
+ "snort": {
+  "file": "snort.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/snort.ogg",
+  "credit": "bruno.auzet, https://freesound.org/s/538697/",
+  "sha256": "939c7107fb0381118d1a5c2d2cd9eeb3ca8bbbae28d104b87a16fc0d25026949"
+ },
+ "splash0": {
+  "file": "splash0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/splash_01.ogg",
+  "credit": "lavender-cc0-sounds / 40-cc0-water-splash-slime-sfx / splash_01.ogg",
+  "sha256": "156f4df0fa1a552d1c4e451284a55000417ea871954dc4b5e0d4302a49e228a8"
+ },
+ "splash1": {
+  "file": "splash1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/splash_02.ogg",
+  "credit": "lavender-cc0-sounds / 40-cc0-water-splash-slime-sfx / splash_02.ogg",
+  "sha256": "eab0bb4bc01386528ba1e6244c6fd8940ee8d3c91ddb9e9cfea186e8560e04de"
+ },
+ "splash2": {
+  "file": "splash2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/splash_06.ogg",
+  "credit": "lavender-cc0-sounds / 40-cc0-water-splash-slime-sfx / splash_06.ogg",
+  "sha256": "3581e5bee7307cbe6be17715714029259685ba283cb3423938378506b386afb4"
+ },
+ "splash3": {
+  "file": "splash3.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/splash_10.ogg",
+  "credit": "lavender-cc0-sounds / 40-cc0-water-splash-slime-sfx / splash_10.ogg",
+  "sha256": "69ec352dc6c0ea4691435e692063f903c98e5292579ba71297d4fbdb51c33649"
+ },
+ "squeak0": {
+  "file": "squeak0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_squeak_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / wood_squeak_01.ogg",
+  "sha256": "c6c90e02993b2e044937f344351b417aeff6841aa4cd683f208d85ececf23392"
+ },
+ "squeak1": {
+  "file": "squeak1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_squeak_02.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / wood_squeak_02.ogg",
+  "sha256": "841793c92034e419afec66538f7cf08f0f36f307aa3a1a5aaf7b664a0a178dee"
+ },
+ "stone0": {
+  "file": "stone0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_concrete_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_concrete_000.ogg",
+  "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe"
+ },
+ "stone1": {
+  "file": "stone1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_concrete_001.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_concrete_001.ogg",
+  "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d"
+ },
+ "stone2": {
+  "file": "stone2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_concrete_003.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_concrete_003.ogg",
+  "sha256": "8b513c2f0316324060b9174b8f28df6c2147418c506e6a53b77f18e149a5547b"
+ },
+ "stone3": {
+  "file": "stone3.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/footstep_concrete_004.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / footstep_concrete_004.ogg",
+  "sha256": "24dd8db2413e5b81ad181e1205c12a1c7801da5f85715d471b92a4b2f632e45e"
+ },
+ "storm_far": {
+  "file": "storm_far.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/storm_far.ogg",
+  "credit": "- **storm_far** — nickmaysoundmusic · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/nickmaysoundmusic/sounds/513251/)",
+  "sha256": "df29cb2ebf20ffe9773662d217bf2619471314dd32c38d65868dd62227a67c4a"
+ },
+ "stream_brook": {
+  "file": "stream_brook.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/stream_brook.ogg",
+  "credit": "- **stream_brook** — cher1101 · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/cher1101/sounds/671883/)",
+  "sha256": "7b4d8a3a9851402093319b3a3c8d76faf6422eee89dffe5a0e9ead65fa0044e1"
+ },
+ "thunder": {
+  "file": "thunder.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/thunder.ogg",
+  "credit": "| `thunder.ogg` | [100 CC0 SFX #2](https://opengameart.org/content/100-cc0-sfx-2) | rubberduck | CC0 1.0 |",
+  "sha256": "8a4f1dee999546b363f989eff92174375eeae7c241dc9beaa0892fb131ef12a9"
+ },
+ "town": {
+  "file": "town.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/town.ogg",
+  "credit": "| `town.ogg` | [S13-05 Light cafe background walla](https://freesound.org/people/craigsmith/sounds/675073/) | craigsmith | CC0 1.0 |",
+  "sha256": "1a679d4c8ee71c82219b647fa68658d1fec83664aba9b870ae206638d589e6d2"
+ },
+ "viol36": {
+  "file": "viol36.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "abdcea431f384e135c469b0f3e4ac2a437f282f521dc5bcbe22abc221536e8de",
+  "midi": 36,
+  "tune": -4
+ },
+ "viol43": {
+  "file": "viol43.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba",
+  "midi": 43,
+  "tune": -2
+ },
+ "viol47": {
+  "file": "viol47.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee",
+  "midi": 47,
+  "tune": -5
+ },
+ "viol50": {
+  "file": "viol50.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8",
+  "midi": 50,
+  "tune": 1
+ },
+ "viol53": {
+  "file": "viol53.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "162054eab4ba118924f8f8986cf1b17ccfd65211d1945743ffbae30b4953f901",
+  "midi": 53,
+  "tune": 4
+ },
+ "viol57": {
+  "file": "viol57.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284",
+  "midi": 57,
+  "tune": -3
+ },
+ "viol60": {
+  "file": "viol60.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "a614ee7ca821b44660236e47b89620cf914ec6ad27a99bc0d9764f47dbe512e1",
+  "midi": 60,
+  "tune": 2
+ },
+ "viol64": {
+  "file": "viol64.wav",
+  "repo": "sgossner/VSCO-2-CE",
+  "path": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+  "credit": "Sam Gossner & Simon Dalzell, VSCO 2 CE, cello section",
+  "sha256": "d2f961e30bf64021cf4acbd88e0e7a1fd1840943ae78c62a711bcce3d109216e",
+  "midi": 64,
+  "tune": 5
+ },
+ "water": {
+  "file": "water.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/water.ogg",
+  "credit": "| `water.ogg` | [100 CC0 SFX #2](https://opengameart.org/content/100-cc0-sfx-2) | rubberduck | CC0 1.0 |",
+  "sha256": "0d060a0d5d510791bb8c1b616b15adf26d3f4aacc2e17e0fef4c993ea8d5c12d"
+ },
+ "waves_calm": {
+  "file": "waves_calm.ogg",
+  "repo": "euuuuuuan/todak-public",
+  "path": "assets/ambience/waves_calm.ogg",
+  "credit": "- **waves_calm** — profispiesser · CC0 1.0 (Creative Commons Zero) · [source](https://freesound.org/people/profispiesser/sounds/543819/)",
+  "sha256": "5f3d2df706c43d27f11eb75b447d260df3ef644db7c97054f22f368dbf36fd45"
+ },
+ "waves": {
+  "file": "waves.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/waves.ogg",
+  "credit": "| `waves.ogg` | [Sea and river wave sounds](https://opengameart.org/content/sea-and-river-wave-sounds) | RandomMind | CC0 1.0 |",
+  "sha256": "ec287c032701864af78519e4a36e9e446f08b0d294552e9f8f2300f0a9902225"
+ },
+ "whale0": {
+  "file": "whale0.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/whale/Humpback_whale_moo_00.mp3",
+  "credit": "| Humpback_whale_moo_00.mp3 | Humpback whale moo.ogg | Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:Humpback_whale_moo.ogg |",
+  "sha256": "bb3e546b25b20c1ae11bfb59a0591fa1f329e7973f57c2201bbf778d5665667a"
+ },
+ "whale2": {
+  "file": "whale2.mp3",
+  "repo": "Warycarpert12/abyssonata",
+  "path": "samples_mp3/whale/653612_01.mp3",
+  "credit": "| 653612_01.mp3 | [ MPooman ] Whale Sounds (High Quality) | MPooman | CC0 1.0 | https://freesound.org/people/MPooman/sounds/653612/ |",
+  "sha256": "4041c17535099a0b9d7ffd607c244619d9555aedf8ffccc8b55597d1e5a23928"
+ },
+ "whinny-1": {
+  "file": "whinny-1.ogg",
+  "repo": "miskibin/warbell",
+  "path": "assets/audio/horse/whinny-1.ogg",
+  "credit": "craigsmith, https://freesound.org/s/437110/",
+  "sha256": "91872f985a809d6eb29ca52fdd664f22efcc1efdf64fd5157ef1a1395ada1526"
+ },
+ "wind": {
+  "file": "wind.ogg",
+  "repo": "BrenoBertucci/Terrarium",
+  "path": "assets/audio/wind.ogg",
+  "credit": "| `wind.ogg` | [wind1](https://opengameart.org/content/wind1) | Luke.RUSTLTD | CC0 1.0 |",
+  "sha256": "870f96593440da2b0134064013ef567535e40fc81507df855626e7b5da4001d3"
+ },
+ "wood0": {
+  "file": "wood0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_heavy_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactWood_heavy_000.ogg",
+  "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d"
+ },
+ "wood1": {
+  "file": "wood1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_light_000.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactWood_light_000.ogg",
+  "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3"
+ },
+ "wood2": {
+  "file": "wood2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_medium_001.ogg",
+  "credit": "lavender-cc0-sounds / kenney_impactsounds / Audio / impactWood_medium_001.ogg",
+  "sha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73"
+ },
+ "work0": {
+  "file": "work0.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/hammer_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / hammer_01.ogg",
+  "sha256": "ebbeac7365b2b4f4eaa6829a3c09e0be46e20950f8322eb5c72a616679d6c482"
+ },
+ "work1": {
+  "file": "work1.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/hammer_02.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / hammer_02.ogg",
+  "sha256": "0e4a3eac2ffd7bd7f3d7dea84df761bd2ef1dbe754199d16f11aa8dd5a668781"
+ },
+ "work2": {
+  "file": "work2.ogg",
+  "repo": "Robj1925/free-sfx-library",
+  "path": "sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_hammer_01.ogg",
+  "credit": "lavender-cc0-sounds / 100-CC0-wood-metal-SFX / wood_hammer_01.ogg",
+  "sha256": "7af2b82ed659153da6c3dd69024e15bdb3c3c5b101c4086ee2181c1f846fe28a"
+ }
+}

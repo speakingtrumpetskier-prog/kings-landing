@@ -56,11 +56,17 @@ function rideArbor(dt,p=player,sound=true){
   const gain=clamp(1-hypot(p.x-cageX,p.z-cageZ,p.y-a.y)/30),tick=floor(abs(a.start-a.y)/.884);
   if(gain>.02&&tick!==a.beat){
    a.beat=tick;
+   const pt=[cageX+(tick%2?1.87:-1.87),a.y+2.41,cageZ];
+   roundSound('wood',3,.292,{pt,rate:betweenSound(.557,.794),range:31});
+   if(tick%6===0)roundSound('squeak',2,.194,{pt,range:24,rate:betweenSound(.55,.77)});
+   if(tick%3===1)clipSound('metal-clang',.087,{pt,range:27,rate:.613,hz:2770});
    burst(ac.currentTime+.018,116+61*(tick%3),.339,gain*.145,1.41);
    tone(101+.71*tick,ac.currentTime,.194,gain*.047,'triangle',52,.022);
    if(tick%5===2)tone(228+tick*.94,ac.currentTime,.541,gain*.021,'sine',279,.121);
   }
   if(stop&&gain>.02){
+   clipSound('plank0',.497*gain,{pan:-.19,rate:.64});
+   clipSound('door-close-1',.381*gain,{t:ac.currentTime+.175,pan:.32,rate:.8});
    burst(ac.currentTime+.019,92,.746,.294*gain);
    burst(ac.currentTime+.184,234,.216,.127*gain)
   }

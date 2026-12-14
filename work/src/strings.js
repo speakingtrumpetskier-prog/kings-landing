@@ -125,6 +125,9 @@ function houseMusic(){
  if(!ac||time<hallNext||!prefs.music||!unlocks.air||!harpHere)return;
  const [x,y,z]=harpHere.p;
  if(dd(cam.x,cam.z,x,z)>180||abs(cam.y-y)>3.72)return;
- for(let [t,i] of unlocks.air)pluck(courses[i],ac.currentTime+.06+t,.188,1.21,musicMix);
+ let pt=harpHere.p.slice();pt[1]+=1.23;
+ let voice=soundNode(musicMix,pt,0,9130,15,ac.currentTime,true);
+ voice.until=ac.currentTime+unlocks.air.at(-1)[0]+2.8;
+ for(let [t,i] of unlocks.air)pluck(courses[i],ac.currentTime+.06+t,.294,1.21,voice.filter);
  hallNext=time+unlocks.air.at(-1)[0]+10
 }

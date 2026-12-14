@@ -3,12 +3,17 @@
 // the rider regain altitude well ahead of towers, including during free turns.
 const flightRoof=new Float32Array(128*128);
 function airGrid(o){
- if(o.crypt||o.hi[1]<8||o.airChecked)return;
+ if(o.crypt||o.hi[1]<2||o.airChecked)return;
  o.airChecked=true;
- let f=o.f,t=o.i;
+ let f=o.f,t=o.i,primary=!o.singleRoom&&o.level<=2&&o.lo[1]>-120&&o.hi[1]<214&&buckets.size>0;
  for(let n=0;n<o.t;n+=3){
   let a=t[n]*7,b=t[n+1]*7,c=t[n+2]*7;
-  let h=max(f[a+1],f[b+1],f[c+1]);if(h<8)continue;
+  let h=max(f[a+1],f[b+1],f[c+1]);
+  if(primary&&h>2.1){
+   let m=rainMaterials[o.b[a*4+23]];
+   if(m&&abs(o.b[a*4+21]-128)>40)rainSurvey(f,a,b,c,m)
+  }
+  if(h<8)continue;
   let u=max(0,floor(min(f[a],f[b],f[c])/8)+64),U=min(127,floor(max(f[a],f[b],f[c])/8)+64);
   let v=max(0,floor(min(f[a+2],f[b+2],f[c+2])/8)+64),V=min(127,floor(max(f[a+2],f[b+2],f[c+2])/8)+64);
   for(let j=v;j<=V;j++)for(let i=u;i<=U;i++){let k=128*j+i;if(h>flightRoof[k])flightRoof[k]=h}

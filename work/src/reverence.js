@@ -223,6 +223,19 @@ function danceScore(q){
   if(i!==-1)struck[i]=time;
   if(!ac||q.quiet||!prefs.audio||!prefs.music)continue;
   let t=ac.currentTime+.023;
+  if(ear?.buf.players){
+   if(!beat||beat===3&&bar<10){
+    playedNote('bass',beat?bass+7:bass,t,1.263,.319,-.28,ear.live);
+    if(!beat)playedNote('viol',bass,t+.068,2.436,.193,.261,ear.live)
+   }
+   if(i>=0){
+    pluck(courses[i],t,.152,1.377,ear.live);
+    if(!beat||beat===3)playedNote('recorder',courses[i]+12,t+.034,.529,.093,.038,ear.live);
+    if(q.extra&&beat===5)playedNote('guitar',courses[i],t+.163,.763,.251,.47,ear.live)
+   }
+   if(bar<11&&beat%3===0)clipSound('framedrum'+(beat?2:0),beat?.101:.166,{t,pan:-.33,rate:.843,out:ear.live});
+   continue
+  }
   if(!beat||beat===3&&bar<10){
    let root=beat?bass+7:bass;
    pluck(root,t,.19,1.526,soundSpace);

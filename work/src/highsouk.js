@@ -17,7 +17,7 @@ function piercedRail(o,n,b,c){
 }
 function woodWalk(x0,x1,u0,u1,y,wide=false){
  let cx=(x0+x1)*.5,z=-(u0+u1)*.5,w=x1-x0,d=u1-u0;
- liftedPath(cx,y,z,w,d);
+ liftedPath(cx,y,z,w,d).tread=OAK;
  box(cx,y-.262,z,w,.258,d,0x875337,OAK,.715);
  solid(cx,y-.269,z,w,.269,d);
  let n=ceil((wide?d:w)/.301);
@@ -190,7 +190,7 @@ function braidedPassage(A,B,w=1.882,sag=.465){
   for(let i=0;i<n;i++){
    let H=h(i/n),T=h((i+1)/n),z=-plank*(i+.5),x=roll(-.048,.048);
    let p=(k,t,y)=>[x+k*w*.5,mix(H,T,t)+y,z+(.5-t)*plank];
-   liftedPath(0,T,z,w,plank+.001,H-T);
+   liftedPath(0,T,z,w,plank+.001,H-T).tread=OAK;
    let L=p(-1,.03,0),F=p(1,.03,0),R=p(1,.97,0),G=p(-1,.97,0);
    let c=tint(0xac7e4c,roll(.81,1.321));
    quad(L,F,R,G,c,OAK,w/2,plank/2,.95,1,0,hash(i,n));

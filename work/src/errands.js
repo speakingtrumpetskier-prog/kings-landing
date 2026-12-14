@@ -105,7 +105,7 @@ function tradeOffer(p,actions,leave){
   }])
  }else if(p.shop){
   actions.push(['Could I rest till morning?',()=>{
-   day=3;lastWatch=-1;changeShift();shadowDay=-1;bell(.24);resumeGame();notify('First light',p.shop.street)
+   day=3;lastWatch=-1;changeShift();shadowDay=-1;clipSound('cloth-2',.227,{rate:.67});resumeGame();notify('First light',p.shop.street)
   }])
  }
 }

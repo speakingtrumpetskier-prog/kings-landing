@@ -25,6 +25,7 @@ function cleanLife(d,external=false){
  let u=d.unlocks,q=d.prefs;
  let a={dice:int(u.dice,1e6),round:int(u.round,8),glass:int(u.glass,3),purse:int(u.purse,1e6,7),decrees:items(u.decrees,4).map(k=>int(k,2)),gatefires:[...new Set(labels(u.gatefires,7))],horse:str(u.horse,25),rideBest:number(u.rideBest,0,999999)};
  for(let k of ['courier','caseClosed','names','shrine','hoisted','glassTide','arbor','rainHouse','whiteFluke'])a[k]=u[k]===true;
+ a.riverCall=int(u.riverCall,4);
  a.tails=int(u.tails,2);a.thread=u.thread===true;a.endKnot=u.endKnot===true;a.sweet=int(u.sweet,4);
  a.familiar=[...new Set(items(u.familiar,180).filter(n=>Number.isInteger(n)&&n>0&&n<2400))];
  a.seaLetters=int(u.seaLetters,2);if(a.seaLetters)a.whiteFluke=true;
@@ -43,7 +44,8 @@ function cleanLife(d,external=false){
  const air=items(u.air,40).filter(p=>Array.isArray(p)).map(p=>[number(p[0],0,20),int(p[1],10)]);
  if(air.length)a.air=air;
  let conf={sense:number(q.sense,.35,2.2,1),volume:number(q.volume,0,1,.52),weather:int(q.weather,2)};
- for(let k of ['head','auto','invert','cycle','map','audio','music'])conf[k]=typeof q[k]==='boolean'?q[k]:prefs[k];
+ for(let k of ['ambience','foley','scoreGain'])conf[k]=number(q[k],0,1,prefs[k]);
+ for(let k of ['head','auto','invert','cycle','map','audio','music','bearings'])conf[k]=typeof q[k]==='boolean'?q[k]:prefs[k];
  let historyLog=items(d.historyLog,240).filter(row=>row&&row.title).map(row=>({title:str(row.title),body:str(row.body,1100),place:str(row.place)}));
  let copies=items(d.copies,24).filter(c=>c&&position(c.pos)).map(c=>({pos:position(c.pos),title:str(c.title,45),name:str(c.name),day:int(c.day,3),sky:int(c.sky,2),flight:!!c.flight}));
  return {format,saved:number(d.saved,0,1e14),name:str(d.name),pos,unlocks:a,prefs:conf,day:int(d.day,3),watchFraction:number(d.watchFraction,-.5,.5),quality:int(d.quality,3,1),walked:number(d.walked,0,1e9),full:number(d.full,0,150),discovered:labels(d.discovered,180),found:labels(d.found,410),lit:labels(d.lit,7),talked:items(d.talked,2400).filter(k=>Number.isSafeInteger(k)&&k>=0&&k<2400),historyLog,copies,lantern:d.lantern===true}

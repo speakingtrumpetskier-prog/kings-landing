@@ -105,7 +105,7 @@ function openJournal(section=leaf){
   const a=printActive(),n=pressTours.reduce((c,r)=>c+editionCount(r,unlocks),0);
   let line=a?'Follow the route to '+sites[a.id].name+'. Press I to print the scene in front of you.':n===20?'All five sets are complete. Download a sheet or choose a stop to take a different view.':'Dorren needs twenty pictures of the city for his shop. Choose a walk and press I at each stop to make a print.';
   entry('The printmaker’s walks',line+'   '+n+' of 20 kept.','Open the book',()=>openPress());
-  keeperNote(entry);tripEntries(entry)
+  fogJournal(entry);keeperNote(entry);tripEntries(entry)
  }
  if(leaf==='people')peopleLeaf(entry);
  if(leaf==='places')placesLeaf(entry);

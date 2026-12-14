@@ -1,0 +1,9 @@
+/outputs/
+/render/
+/releases/
+/work/captures/
+/work/edgeProfile/
+/work/mix.html
+/work/bench.html
+/work/smoke.html
+__pycache__/

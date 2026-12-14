@@ -119,6 +119,19 @@ function fishSong(t){
    [69,65,64,62,69,67,65,64,65,62,69,72,71,67,69,64],
    [62,69,71,72,77,74,76,72,69,65,67,69,62,65,69,73]][unlocks.fish||0];
   let note=melody[m],root=440*pow(2,(note-69)/12);
+  if(ear?.buf.players){
+   // Each musician keeps their place in the parade and shares a downbeat.
+   let at=i=>[bearers[i].x,bearers[i].y+1.46,bearers[i].z];
+   let k=vol**.45;
+   let drummer=at(14),strings=at(7),flute=at(0);
+   clipSound('framedrum'+[0,2,1,3][m%4],.53*k,{pt:drummer,range:36,t,out:ear.live,rate:betweenSound(.879,1.016)});
+   if(m%2===0)clipSound('shaker'+(m%4?3:0),.217*k,{pt:drummer,t:t+.224,range:34,out:ear.live});
+   playedNote('guitar',note-12,t+.013,.739,.721*k,0,ear.live,strings);
+   if(m%4===2)playedNote('guitar',note-9,t+.212,.481,.333*k,0,ear.live,strings);
+   if(m%4===0)playedNote('bass',note-24,t+.049,1.348,.451*k,0,ear.live,strings);
+   if(!((j>>4)&1)&&m%4!==3)playedNote('recorder',note,t+.064,.346,.216*k,0,ear.live,flute);
+   return vol
+  }
   tone(m%2?159:112,t,.212,.164*vol,'sine',77,.003,musicMix);
   burst(t,652,.082,vol*.034);
   pluck(note,t+.01,vol*.195,.88);

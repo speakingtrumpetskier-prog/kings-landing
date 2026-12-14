@@ -101,7 +101,8 @@ function focusedItem(){
  }
  if(cisternInside(player.x,player.y,player.z))cisternPrompt(consider);
  if(view.d[1]<-.183)for(let c of mousers)if(!c.gone)consider(c,c.x,c.y+.467,c.z,3.49,'cat','Greet '+c.name,.249);
- for(let o of people)consider(o,o.x,o.y+1.47*o.look.size,o.z,3.28,'person','Speak to '+o.name);
+ const answering=fogTarget();
+ for(let o of people)consider(o,o.x,o.y+1.47*o.look.size,o.z,3.28,'person',o===answering?'Answer '+o.name:'Speak to '+o.name,o===answering?.66:0);
  for(let t of treasures)consider(t,t.x,t.y,t.z,3.32,'item',t.extra==='votive'?'Visit '+t.title:t.title,.26);
  for(let t of links)consider(t,t.x,t.y,t.z,3.32,'way',t.label,.37);
  const room=roomAt(player.x,player.z);
@@ -130,7 +131,7 @@ function markFromStory(name){
  const s=bySite(name);if(s)mapTarget(s);resumeGame()
 }
 function readiness(){return caseNotes.every(row=>found.has(row[0]))}
-function converse(o){
+function converse(o,skipWhistle=false){
  setMode('story');heldFocus=o;o.focus=true;storyNPC=o;
  setDialogueView(o);
  const h=o.say,role=o.role,name=o.name,home=o.route?.name||roomName(o.x,o.y,o.z);
@@ -142,6 +143,7 @@ function converse(o){
  let visited=talked.has(o.id);
  talked.add(o.id);
  const leave=['Goodbye',resumeGame];
+ if(!skipWhistle&&o===fogTarget()){fogGreeting(o,job);return}
  if(name==='Lysa'){
   unlocks.courier=true;
   if(readiness()&&!unlocks.caseClosed){
@@ -185,7 +187,7 @@ function converse(o){
 }
 function diceRound(score=0,other=null){
  let points=other??ri(11,19);
- const rollDice=()=>{let n=ri(1,6);chime(.46);if(n===1)end(false,'A one. The table erupts in laughter.');else if(score+n>points)end(true,'You throw a '+n+' and beat the innkeeper by '+(score+n-points)+'.');else diceRound(score+n,points)};
+ const rollDice=()=>{let n=ri(1,6);if(!clipSound('dice-throw-1',.491,{pan:.17,rate:ear?betweenSound(.83,1.08):1}))chime(.46);if(n===1)end(false,'A one. The table erupts in laughter.');else if(score+n>points)end(true,'You throw a '+n+' and beat the innkeeper by '+(score+n-points)+'.');else diceRound(score+n,points)};
  function end(ok,line){
   if(ok){unlocks.dice++;unlocks.purse=cash()+2;line+=' Mella hands you two coppers.'}
   storyPanel('The Gilded Gull',ok?'You win':'Mella wins',line,[['Play again',()=>diceRound()],['Stand up',resumeGame]])
@@ -227,6 +229,7 @@ function inspectItem(t){
  if(key.startsWith('keeper')){readScrap(t);return}
  if(key==='survey')actions.push(['Find a maker’s mark',markClue]);
  if(key==='voices')actions.push(['Put an ear to the pipe',()=>{
+  earToPipe();
   let i=courtRecord().length;
   const voice=i?['The clerk upstairs reads out the most recent judgment. “'+petitions[i-1].grants[courtRecord()[i-1]][1]+'”']:['“The first man’s boots have given out, Belden. Lend him yours before you take him into the hall.”'];
   storyPanel('The Whispering Room','Behind the dais',voice[0],[['Mark the throne',()=>markFromStory('The Iron Throne')],['Leave',resumeGame]])

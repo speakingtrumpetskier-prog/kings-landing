@@ -1,0 +1,808 @@
+{
+ "bass2": {
+  "bank": "players",
+  "offset": 0.167,
+  "seconds": 1.5,
+  "rms": 0.13766,
+  "key": 34.07
+ },
+ "bass4": {
+  "bank": "players",
+  "offset": 1.834,
+  "seconds": 1.5,
+  "rms": 0.14123,
+  "key": 37.54
+ },
+ "bass6": {
+  "bank": "players",
+  "offset": 3.501,
+  "seconds": 1.5,
+  "rms": 0.1387,
+  "key": 42.0
+ },
+ "bass8": {
+  "bank": "players",
+  "offset": 5.168,
+  "seconds": 1.5,
+  "rms": 0.11772,
+  "key": 49.0
+ },
+ "framedrum0": {
+  "bank": "players",
+  "offset": 6.835,
+  "seconds": 2.0,
+  "rms": 0.09522
+ },
+ "framedrum1": {
+  "bank": "players",
+  "offset": 9.002,
+  "seconds": 1.72171875,
+  "rms": 0.0745
+ },
+ "framedrum2": {
+  "bank": "players",
+  "offset": 10.89071875,
+  "seconds": 0.676625,
+  "rms": 0.07096
+ },
+ "framedrum3": {
+  "bank": "players",
+  "offset": 11.73434375,
+  "seconds": 0.77134375,
+  "rms": 0.06491
+ },
+ "guitar0": {
+  "bank": "players",
+  "offset": 12.6726875,
+  "seconds": 2.0,
+  "rms": 0.10328,
+  "key": 38.17
+ },
+ "guitar2": {
+  "bank": "players",
+  "offset": 14.8396875,
+  "seconds": 2.0,
+  "rms": 0.06909,
+  "key": 45.0
+ },
+ "guitar4": {
+  "bank": "players",
+  "offset": 17.0066875,
+  "seconds": 2.0,
+  "rms": 0.05326,
+  "key": 52.07
+ },
+ "guitar5": {
+  "bank": "players",
+  "offset": 19.1736875,
+  "seconds": 2.0,
+  "rms": 0.08955,
+  "key": 55.04
+ },
+ "guitar6": {
+  "bank": "players",
+  "offset": 21.3406875,
+  "seconds": 2.0,
+  "rms": 0.04524,
+  "key": 59.08
+ },
+ "guitar7": {
+  "bank": "players",
+  "offset": 23.5076875,
+  "seconds": 2.0,
+  "rms": 0.06297,
+  "key": 62.08
+ },
+ "guitar8": {
+  "bank": "players",
+  "offset": 25.6746875,
+  "seconds": 2.0,
+  "rms": 0.05327,
+  "key": 66.07
+ },
+ "logdrum0": {
+  "bank": "players",
+  "offset": 27.8416875,
+  "seconds": 1.10046875,
+  "rms": 0.1242
+ },
+ "logdrum2": {
+  "bank": "players",
+  "offset": 29.10915625,
+  "seconds": 0.901625,
+  "rms": 0.08141
+ },
+ "recorder0": {
+  "bank": "players",
+  "offset": 30.17778125,
+  "seconds": 1.79209375,
+  "rms": 0.14117,
+  "key": 53.08
+ },
+ "recorder1": {
+  "bank": "players",
+  "offset": 32.136875,
+  "seconds": 1.8,
+  "rms": 0.141,
+  "key": 55.92
+ },
+ "recorder2": {
+  "bank": "players",
+  "offset": 34.103875,
+  "seconds": 1.8,
+  "rms": 0.14141,
+  "key": 59.92
+ },
+ "recorder3": {
+  "bank": "players",
+  "offset": 36.070875,
+  "seconds": 1.8,
+  "rms": 0.14144,
+  "key": 64.01
+ },
+ "recorder4": {
+  "bank": "players",
+  "offset": 38.037875,
+  "seconds": 1.8,
+  "rms": 0.14132,
+  "key": 68.04
+ },
+ "recorder5": {
+  "bank": "players",
+  "offset": 40.004875,
+  "seconds": 1.8,
+  "rms": 0.14125,
+  "key": 71.97
+ },
+ "recorder6": {
+  "bank": "players",
+  "offset": 41.971875,
+  "seconds": 1.79215625,
+  "rms": 0.14133,
+  "key": 76.05
+ },
+ "shaker0": {
+  "bank": "players",
+  "offset": 43.93103125,
+  "seconds": 0.2653125,
+  "rms": 0.10856
+ },
+ "shaker3": {
+  "bank": "players",
+  "offset": 44.36334375,
+  "seconds": 0.16509375,
+  "rms": 0.13909
+ },
+ "viol36": {
+  "bank": "players",
+  "offset": 44.6954375,
+  "seconds": 6.34434375,
+  "rms": 0.13936,
+  "key": 35.96
+ },
+ "viol43": {
+  "bank": "players",
+  "offset": 51.20678125,
+  "seconds": 6.33053125,
+  "rms": 0.13985,
+  "key": 42.98
+ },
+ "viol47": {
+  "bank": "players",
+  "offset": 57.7043125,
+  "seconds": 6.32509375,
+  "rms": 0.13988,
+  "key": 46.95
+ },
+ "viol50": {
+  "bank": "players",
+  "offset": 64.19640625,
+  "seconds": 6.36775,
+  "rms": 0.13983,
+  "key": 50.01
+ },
+ "viol53": {
+  "bank": "players",
+  "offset": 70.73115625,
+  "seconds": 6.3623125,
+  "rms": 0.13972,
+  "key": 53.04
+ },
+ "viol57": {
+  "bank": "players",
+  "offset": 77.26046875,
+  "seconds": 6.3830625,
+  "rms": 0.14009,
+  "key": 56.97
+ },
+ "viol60": {
+  "bank": "players",
+  "offset": 83.81053125,
+  "seconds": 6.3845,
+  "rms": 0.1403,
+  "key": 60.02
+ },
+ "viol64": {
+  "bank": "players",
+  "offset": 90.36203125,
+  "seconds": 6.3889375,
+  "rms": 0.13996,
+  "key": 64.05
+ },
+ "birds": {
+  "bank": "streets",
+  "offset": 0.167,
+  "seconds": 22.37,
+  "rms": 0.08645
+ },
+ "birds_dawn": {
+  "bank": "streets",
+  "offset": 22.704,
+  "seconds": 19.37,
+  "rms": 0.10672
+ },
+ "cafe": {
+  "bank": "streets",
+  "offset": 42.241,
+  "seconds": 20.37,
+  "rms": 0.10609
+ },
+ "cicadas": {
+  "bank": "streets",
+  "offset": 62.778,
+  "seconds": 13.37,
+  "rms": 0.10541
+ },
+ "crickets": {
+  "bank": "streets",
+  "offset": 76.315,
+  "seconds": 20.37,
+  "rms": 0.10668
+ },
+ "crowd": {
+  "bank": "streets",
+  "offset": 96.852,
+  "seconds": 25.36134375,
+  "rms": 0.10639
+ },
+ "fire": {
+  "bank": "streets",
+  "offset": 122.38034375,
+  "seconds": 20.37,
+  "rms": 0.10621
+ },
+ "forest": {
+  "bank": "streets",
+  "offset": 142.91734375,
+  "seconds": 28.37,
+  "rms": 0.10515
+ },
+ "kitchen": {
+  "bank": "streets",
+  "offset": 171.45434375,
+  "seconds": 15.37,
+  "rms": 0.0669
+ },
+ "town": {
+  "bank": "streets",
+  "offset": 186.99134375,
+  "seconds": 14.37,
+  "rms": 0.1053
+ },
+ "blow": {
+  "bank": "foley",
+  "offset": 0.167,
+  "seconds": 3.8550625,
+  "rms": 0.08515
+ },
+ "board0": {
+  "bank": "foley",
+  "offset": 4.1890625,
+  "seconds": 0.284,
+  "rms": 0.12121
+ },
+ "board1": {
+  "bank": "foley",
+  "offset": 4.6400625,
+  "seconds": 0.23534375,
+  "rms": 0.12113
+ },
+ "board2": {
+  "bank": "foley",
+  "offset": 5.04240625,
+  "seconds": 0.21115625,
+  "rms": 0.05386
+ },
+ "board3": {
+  "bank": "foley",
+  "offset": 5.4205625,
+  "seconds": 0.33678125,
+  "rms": 0.06568
+ },
+ "book-flip": {
+  "bank": "foley",
+  "offset": 5.92434375,
+  "seconds": 0.3955625,
+  "rms": 0.0447
+ },
+ "book-place": {
+  "bank": "foley",
+  "offset": 6.48690625,
+  "seconds": 0.253375,
+  "rms": 0.10967
+ },
+ "bubble0": {
+  "bank": "foley",
+  "offset": 6.90728125,
+  "seconds": 0.318375,
+  "rms": 0.12295
+ },
+ "bubble1": {
+  "bank": "foley",
+  "offset": 7.39265625,
+  "seconds": 0.52484375,
+  "rms": 0.05224
+ },
+ "cat0": {
+  "bank": "foley",
+  "offset": 8.0845,
+  "seconds": 0.6,
+  "rms": 0.12511
+ },
+ "cat1": {
+  "bank": "foley",
+  "offset": 8.8515,
+  "seconds": 0.9506875,
+  "rms": 0.12366
+ },
+ "cat2": {
+  "bank": "foley",
+  "offset": 9.9691875,
+  "seconds": 0.9,
+  "rms": 0.12381
+ },
+ "cat3": {
+  "bank": "foley",
+  "offset": 11.0361875,
+  "seconds": 0.58275,
+  "rms": 0.12437
+ },
+ "cloth-1": {
+  "bank": "foley",
+  "offset": 11.7859375,
+  "seconds": 0.5789375,
+  "rms": 0.08499
+ },
+ "cloth-2": {
+  "bank": "foley",
+  "offset": 12.531875,
+  "seconds": 0.35284375,
+  "rms": 0.11135
+ },
+ "crack0": {
+  "bank": "foley",
+  "offset": 13.05171875,
+  "seconds": 0.1698125,
+  "rms": 0.04791
+ },
+ "crack1": {
+  "bank": "foley",
+  "offset": 13.38853125,
+  "seconds": 0.29928125,
+  "rms": 0.04915
+ },
+ "dice-throw-1": {
+  "bank": "foley",
+  "offset": 13.8548125,
+  "seconds": 0.6,
+  "rms": 0.03802
+ },
+ "door-close-1": {
+  "bank": "foley",
+  "offset": 14.6218125,
+  "seconds": 0.659625,
+  "rms": 0.10719
+ },
+ "door-creak": {
+  "bank": "foley",
+  "offset": 15.4484375,
+  "seconds": 0.82084375,
+  "rms": 0.11907
+ },
+ "duck0": {
+  "bank": "foley",
+  "offset": 16.43628125,
+  "seconds": 0.27140625,
+  "rms": 0.10077
+ },
+ "duck1": {
+  "bank": "foley",
+  "offset": 16.8746875,
+  "seconds": 0.2486875,
+  "rms": 0.10199
+ },
+ "duck2": {
+  "bank": "foley",
+  "offset": 17.290375,
+  "seconds": 0.2485,
+  "rms": 0.10399
+ },
+ "earth0": {
+  "bank": "foley",
+  "offset": 17.705875,
+  "seconds": 0.38478125,
+  "rms": 0.09542
+ },
+ "earth1": {
+  "bank": "foley",
+  "offset": 18.25765625,
+  "seconds": 0.2876875,
+  "rms": 0.09421
+ },
+ "forge0": {
+  "bank": "foley",
+  "offset": 18.71234375,
+  "seconds": 1.685875,
+  "rms": 0.06326
+ },
+ "forge1": {
+  "bank": "foley",
+  "offset": 20.56521875,
+  "seconds": 1.516,
+  "rms": 0.07798
+ },
+ "forge2": {
+  "bank": "foley",
+  "offset": 22.24821875,
+  "seconds": 1.8976875,
+  "rms": 0.01805
+ },
+ "glass": {
+  "bank": "foley",
+  "offset": 24.31290625,
+  "seconds": 0.43325,
+  "rms": 0.08332
+ },
+ "grass": {
+  "bank": "foley",
+  "offset": 24.91315625,
+  "seconds": 0.43965625,
+  "rms": 0.05714
+ },
+ "gull0": {
+  "bank": "foley",
+  "offset": 25.5198125,
+  "seconds": 9.3598125,
+  "rms": 0.12089
+ },
+ "gull1": {
+  "bank": "foley",
+  "offset": 35.046625,
+  "seconds": 1.79259375,
+  "rms": 0.12118
+ },
+ "gull2": {
+  "bank": "foley",
+  "offset": 37.00621875,
+  "seconds": 6.4073125,
+  "rms": 0.0977
+ },
+ "gull4": {
+  "bank": "foley",
+  "offset": 43.58053125,
+  "seconds": 4.56365625,
+  "rms": 0.12219
+ },
+ "hoof1": {
+  "bank": "foley",
+  "offset": 48.3111875,
+  "seconds": 0.18140625,
+  "rms": 0.11873
+ },
+ "hoof2": {
+  "bank": "foley",
+  "offset": 48.65959375,
+  "seconds": 0.18140625,
+  "rms": 0.10938
+ },
+ "hoof3": {
+  "bank": "foley",
+  "offset": 49.008,
+  "seconds": 0.18140625,
+  "rms": 0.12161
+ },
+ "hoof4": {
+  "bank": "foley",
+  "offset": 49.35640625,
+  "seconds": 0.17125,
+  "rms": 0.11764
+ },
+ "hoof5": {
+  "bank": "foley",
+  "offset": 49.69465625,
+  "seconds": 0.167125,
+  "rms": 0.11976
+ },
+ "hoof6": {
+  "bank": "foley",
+  "offset": 50.02878125,
+  "seconds": 0.167125,
+  "rms": 0.12122
+ },
+ "leaf0": {
+  "bank": "foley",
+  "offset": 50.36290625,
+  "seconds": 0.7746875,
+  "rms": 0.03381
+ },
+ "leaf1": {
+  "bank": "foley",
+  "offset": 51.30459375,
+  "seconds": 0.67071875,
+  "rms": 0.04029
+ },
+ "leaf2": {
+  "bank": "foley",
+  "offset": 52.1423125,
+  "seconds": 0.6664375,
+  "rms": 0.0351
+ },
+ "metal-clang": {
+  "bank": "foley",
+  "offset": 52.97575,
+  "seconds": 0.398375,
+  "rms": 0.11738
+ },
+ "plank0": {
+  "bank": "foley",
+  "offset": 53.541125,
+  "seconds": 0.77903125,
+  "rms": 0.06685
+ },
+ "pot0": {
+  "bank": "foley",
+  "offset": 54.48715625,
+  "seconds": 0.49421875,
+  "rms": 0.10934
+ },
+ "pot1": {
+  "bank": "foley",
+  "offset": 55.148375,
+  "seconds": 0.5424375,
+  "rms": 0.06168
+ },
+ "pot2": {
+  "bank": "foley",
+  "offset": 55.8578125,
+  "seconds": 0.6536875,
+  "rms": 0.07996
+ },
+ "puddle0": {
+  "bank": "foley",
+  "offset": 56.6785,
+  "seconds": 0.28028125,
+  "rms": 0.08064
+ },
+ "puddle1": {
+  "bank": "foley",
+  "offset": 57.12578125,
+  "seconds": 0.39265625,
+  "rms": 0.10044
+ },
+ "puddle2": {
+  "bank": "foley",
+  "offset": 57.6854375,
+  "seconds": 0.375875,
+  "rms": 0.0772
+ },
+ "rag0": {
+  "bank": "foley",
+  "offset": 58.2283125,
+  "seconds": 0.16690625,
+  "rms": 0.08287
+ },
+ "rag1": {
+  "bank": "foley",
+  "offset": 58.56221875,
+  "seconds": 0.14190625,
+  "rms": 0.11939
+ },
+ "rag2": {
+  "bank": "foley",
+  "offset": 58.871125,
+  "seconds": 0.14190625,
+  "rms": 0.08589
+ },
+ "snort": {
+  "bank": "foley",
+  "offset": 59.18003125,
+  "seconds": 1.15,
+  "rms": 0.12092
+ },
+ "splash0": {
+  "bank": "foley",
+  "offset": 60.49703125,
+  "seconds": 1.3269375,
+  "rms": 0.02003
+ },
+ "splash1": {
+  "bank": "foley",
+  "offset": 61.99096875,
+  "seconds": 0.70259375,
+  "rms": 0.0462
+ },
+ "splash2": {
+  "bank": "foley",
+  "offset": 62.8605625,
+  "seconds": 0.45140625,
+  "rms": 0.07054
+ },
+ "splash3": {
+  "bank": "foley",
+  "offset": 63.47896875,
+  "seconds": 0.308375,
+  "rms": 0.05606
+ },
+ "squeak0": {
+  "bank": "foley",
+  "offset": 63.95434375,
+  "seconds": 0.40471875,
+  "rms": 0.05229
+ },
+ "squeak1": {
+  "bank": "foley",
+  "offset": 64.5260625,
+  "seconds": 0.34721875,
+  "rms": 0.04804
+ },
+ "stone0": {
+  "bank": "foley",
+  "offset": 65.04028125,
+  "seconds": 0.10303125,
+  "rms": 0.09584
+ },
+ "stone1": {
+  "bank": "foley",
+  "offset": 65.3103125,
+  "seconds": 0.10475,
+  "rms": 0.08263
+ },
+ "stone2": {
+  "bank": "foley",
+  "offset": 65.5820625,
+  "seconds": 0.107625,
+  "rms": 0.08581
+ },
+ "stone3": {
+  "bank": "foley",
+  "offset": 65.8566875,
+  "seconds": 0.11146875,
+  "rms": 0.09164
+ },
+ "storm_far": {
+  "bank": "foley",
+  "offset": 66.13515625,
+  "seconds": 19.0,
+  "rms": 0.12442
+ },
+ "thunder": {
+  "bank": "foley",
+  "offset": 85.30215625,
+  "seconds": 4.8744375,
+  "rms": 0.0688
+ },
+ "whale0": {
+  "bank": "foley",
+  "offset": 90.34359375,
+  "seconds": 4.65478125,
+  "rms": 0.12363
+ },
+ "whale2": {
+  "bank": "foley",
+  "offset": 95.165375,
+  "seconds": 8.5,
+  "rms": 0.12392
+ },
+ "whinny-1": {
+  "bank": "foley",
+  "offset": 103.832375,
+  "seconds": 1.94465625,
+  "rms": 0.12425
+ },
+ "wood0": {
+  "bank": "foley",
+  "offset": 105.94403125,
+  "seconds": 0.31015625,
+  "rms": 0.1041
+ },
+ "wood1": {
+  "bank": "foley",
+  "offset": 106.4211875,
+  "seconds": 0.26271875,
+  "rms": 0.08629
+ },
+ "wood2": {
+  "bank": "foley",
+  "offset": 106.85090625,
+  "seconds": 0.32978125,
+  "rms": 0.10116
+ },
+ "work0": {
+  "bank": "foley",
+  "offset": 107.3476875,
+  "seconds": 0.48584375,
+  "rms": 0.07369
+ },
+ "work1": {
+  "bank": "foley",
+  "offset": 108.00053125,
+  "seconds": 0.23715625,
+  "rms": 0.06144
+ },
+ "work2": {
+  "bank": "foley",
+  "offset": 108.4046875,
+  "seconds": 0.3101875,
+  "rms": 0.1183
+ },
+ "cave": {
+  "bank": "water",
+  "offset": 0.167,
+  "seconds": 26.37,
+  "rms": 0.06596
+ },
+ "drip0": {
+  "bank": "water",
+  "offset": 26.704,
+  "seconds": 10.68,
+  "rms": 0.0355
+ },
+ "rain": {
+  "bank": "water",
+  "offset": 37.551,
+  "seconds": 20.37,
+  "rms": 0.10658
+ },
+ "rainlight": {
+  "bank": "water",
+  "offset": 58.088,
+  "seconds": 20.37,
+  "rms": 0.09672
+ },
+ "rainpan": {
+  "bank": "water",
+  "offset": 78.625,
+  "seconds": 19.37,
+  "rms": 0.06903
+ },
+ "stream_brook": {
+  "bank": "water",
+  "offset": 98.162,
+  "seconds": 18.37,
+  "rms": 0.09757
+ },
+ "water": {
+  "bank": "water",
+  "offset": 116.699,
+  "seconds": 7.565,
+  "rms": 0.10621
+ },
+ "waves": {
+  "bank": "water",
+  "offset": 124.431,
+  "seconds": 25.37,
+  "rms": 0.1059
+ },
+ "waves_calm": {
+  "bank": "water",
+  "offset": 149.968,
+  "seconds": 27.37,
+  "rms": 0.10476
+ },
+ "wind": {
+  "bank": "water",
+  "offset": 177.505,
+  "seconds": 27.37,
+  "rms": 0.10653
+ }
+}

@@ -37,7 +37,7 @@ function saddle(o,here=false){
  if(!here)unlocks.horse=o.name;
  setSteed(p);lastHoof=0;activeRoute=null;guideTick=-100;
  notify(o.name,'W A S D   Ride   ·   Shift   Gallop   ·   G or E   Dismount');
- if(ac&&prefs.audio){let t=ac.currentTime;burst(t,490,.48,.093);tone(246,t+.03,.38,.025,'triangle',181,.047)}
+ if(ac&&prefs.audio){clipSound('snort',.24,{pan:.204});clipSound('cloth-1',.21,{rate:.68})}
 }
 function whistle(){
  if(mount){stepDown();return}
@@ -91,9 +91,7 @@ function canter(dt,f,r){
  if(o.steps>lastHoof+1.485+.024*o.drive){
   lastHoof=o.steps;
   if(ac&&prefs.audio){
-   let t=ac.currentTime,d=sin(o.phase);
-   burst(t,585+d*97,.106,.189,.81);tone(113+d*26,t,.175,.14,'sine',68,.009);
-   burst(t+.053,1770,.136,.094,.89)
+   hoofSound(o,ac.currentTime)
   }
  }
  p.last=[p.x,p.y,p.z,p.yaw,p.pitch];jumpQueued=false;

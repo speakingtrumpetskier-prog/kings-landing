@@ -1,4 +1,4 @@
-const keys=new Set(),heldTouch=new Set(),moves={x:0,y:0},prefs={cycle:false,weather:0,invert:false,sense:1,head:true,map:false,audio:true,music:true,auto:true,volume:.52};
+const keys=new Set(),heldTouch=new Set(),moves={x:0,y:0},prefs={cycle:false,weather:0,invert:false,sense:1,head:true,map:false,audio:true,music:true,auto:true,volume:.64,ambience:.8,foley:.75,scoreGain:.7,bearings:false};
 let dragging=false,dragX=0,dragY=0,lockUsed=false,startEpoch=0,warpTime=-10,zoneAt=0,walked=0,frameAvg=0,baseSpeed=0,hintAt=0,streamAt=-1,lastStep=0,zone='',jumpQueued=false,toastAt=0,waitingLock=false;
 let startChoice=0,activeRoute=null,targetSite=null,heldFocus=null,activeSeat=false,prevSize=0;
 const bySite=name=>sites.find(s=>s.name===name);
@@ -107,12 +107,13 @@ function switchFly(){
   else{posAt(...p.last);notify('Returned to your last foothold','There was no clear ground below.')}
  }
 }
-function changeDay(){watchFraction=0;day=(day+1)%sunpresets.length;changeShift();shadowDay=-1;notify(sunpresets[day].name,'T   ·   Change time of day');if(typeof bell==='function')bell(.37)}
+function changeDay(){watchFraction=0;day=(day+1)%sunpresets.length;changeShift();shadowDay=-1;notify(sunpresets[day].name,'T   ·   Change time of day');if(ear)clipSound('cloth-2',.151,{pan:.276,rate:.73})}
 function roomAt(x,z){return roomGrid.at(x,z).find(o=>inside(o,x,z,-.11))}
 function roomName(x,y,z){
  if(y>43.9&&y<52.492&&onSculleryStep(x,z))return 'The Serving Stair';
  if(y>=43&&y<51.231&&x>199.921&&x<206.68&&z>125.62&&z<138)return 'The Cold Larder';
  if(byCarrier(x,y,z))return 'The Arbor';
+ if(abs(x-188.5)<23.53&&abs(z-120.27)<17.58&&y>=43.7&&y<51.6)return 'The Black Cells';
  const highRoom=skyName(x,y,z);if(highRoom)return highRoom;
  if(inLair(x,y,z))return lairName(x,z);
  if(cisternInside(x,y,z))return z> -68?x>84?'The Lantern Cut':'Dry Stair':'The Drowned Bell';
@@ -200,11 +201,11 @@ function advance(dt){
   D=abs(dx)+abs(dz)
  }else{
   if(jumpQueued&&p.ground&&!byCarrier(p.x,p.y,p.z,.73)){p.vy=4.63;p.ground=false}
-  let x=p.x,z=p.z,n=max(1,ceil(hypot(dx,dz)/.121),ceil(dt/.018));
+  let wasAir=!p.ground,x=p.x,z=p.z,n=max(1,ceil(hypot(dx,dz)/.121),ceil(dt/.018));
   for(let j=0;j<n;j++)moveStep(p,dx/n,dz/n,dt/n);
   D=hypot(x-p.x,z-p.z);
   p.walk+=D;if(p.ground)walked+=D;
-  if(p.ground&&p.walk-lastStep>1.77){lastStep=p.walk;if(typeof foot==='function')foot()}
+  if(p.ground&&(wasAir||p.walk-lastStep>1.77)){lastStep=p.walk;if(typeof foot==='function')foot(wasAir)}
   if(lastStep>p.walk)lastStep=p.walk;
   if(p.ground&&!obstructed(p.x,p.y,p.z,.337))p.last=carryHome(p)||[p.x,p.y,p.z,p.yaw,p.pitch]
  }
@@ -235,6 +236,7 @@ function grabLook(){
 }
 function clearInputs(){keys.clear();heldTouch.clear();moves.x=moves.y=0;jumpQueued=dragging=false}
 function setMode(next,grab=false){
+ if(mode==='pause'&&next!=='pause'&&listeningPage)listenBook(false);
  if(quadrille&&next!=='measure'){releaseMeasure(quadrille);audioLevels()}
  if(paperWing&&next!=='walk'&&next!=='pause')alightMyrian(true);
  if(needleFrame&&next!=='walk'&&next!=='pause')needleFrame=null;
@@ -245,7 +247,7 @@ function setMode(next,grab=false){
  if(dialogueEye)endDialogueView();
  const returning=next==='walk';
  if(heldFocus){heldFocus.focus=false;heldFocus=null}
- clearInputs();mode=next;
+ clearInputs();mode=next;if(typeof audioLevels==='function')audioLevels();
  document.body.dataset.mode=mode;
  if(!returning&&document.pointerLockElement===canvas)document.exitPointerLock();
  if(returning){canvas.focus();if(grab)grabLook()}
@@ -289,6 +291,7 @@ function listen(){
    return
   }
   if(mode==='plate'){lensKey(e);return}
+  if(mode==='pause'&&listeningPage&&k==='Escape'){listenBook(false);$('#openMix').focus();return}
   if(e.target?.tagName==='INPUT'&&!['Escape','Tab'].includes(k))return;
   if(mode==='start'&&e.target?.tagName==='SELECT')return;
   if(mode==='folio'){if((k==='Space'||k==='Enter')&&e.target?.tagName==='BUTTON')return;if(k!=='Tab')e.preventDefault();pressKeys(k);return}
@@ -332,6 +335,7 @@ function listen(){
   else if(k==='KeyV'&&dream){if(dream.auto)steerDream();else{rideDream();notify('Guided flight','Use the mouse to look around   ·   WASD to steer')}}
   else if(k==='KeyV'&&sailing)chartCourse();
   else if(k==='KeyB')toggleSound();
+  else if(k==='KeyU')callAcross();
   else if(k==='KeyR')resetPlayer();
   else if(k==='Space')jumpQueued=true;
   else if(k==='KeyG')whistle();

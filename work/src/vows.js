@@ -126,6 +126,16 @@ function vowsMusic(c,t){
  const bass=[50,46,53,48,50,46,55,45,50,48,46,53,55,48,45,50,46,53,50][floor(beat/4)];
  if(!bass)return;
  const root=440*pow(2,(bass-69)/12);
+ if(ear.buf.players){
+  const tune=[74,69,65,69,70,65,62,65,72,69,65,67,64,67,72,76],v=t>12&&t<29?.7:1;
+  if(beat%4===0){
+   playedNote('viol',bass-12,now,2.38,.243*v,-.216,ear.live);
+   playedNote('viol',bass+7,now+.079,2.125,.131*v,.331,ear.live)
+  }
+  playedNote('guitar',tune[beat%16]-12,now+.018,1.453,.266*v,.097,ear.live);
+  if(beat>56&&beat%4===0)playedNote('recorder',tune[beat%16],now+.032,1.492,.086,-.47,ear.live);
+  return
+ }
  if(beat%4===0){
   tone(root,now,3.21,.116,'triangle',root,.648,musicMix);
   tone(1.501*root,now,3.62,.087,'sine',1.499*root,.653,musicMix)

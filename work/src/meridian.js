@@ -199,7 +199,7 @@ function fiveWays(){
 function crossingDial(){
  storyPanel('The Five Ways','Beneath the clock','Choose a watch to wait for under the arches. When the bell sounds, the markets change hands and the streets fill again.',[
   ...[3,0,1,2].map(i=>[sunpresets[i].name+(i===day?'   ·   Now':''),()=>{
-   day=i;watchFraction=0;shadowDay=-1;changeShift();bell(.773);resumeGame()
+   day=i;watchFraction=0;shadowDay=-1;changeShift();clipSound('cloth-2',.21,{pan:-.32,rate:.87});resumeGame()
   }]),['Keep walking',resumeGame]
  ])
 }

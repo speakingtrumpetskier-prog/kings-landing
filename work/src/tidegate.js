@@ -6,7 +6,7 @@ function liftedPath(x,y,z,w,d,dh=0,axis=0){
 }
 function laidFlight(x,a,b,lo,hi,w,n,c=cream,m=FLAGS,plinth=lo-.5,rail=0){
  let ray=Math.sign(b-a),dh=hi-lo,d=abs(b-a);
- liftedPath(x,ray<0?lo:hi,-(a+b)*.5,w+.12,d,ray<0?dh:-dh);
+ liftedPath(x,ray<0?lo:hi,-(a+b)*.5,w+.12,d,ray<0?dh:-dh).tread=m;
  for(let j=1;j<=n;j++){
   let Y=lo+j*dh/n,z=-mix(a,b,(j-.5)/n),H=d/n;
   // Allow a thin soffit when a through walk runs below the stair

@@ -13,7 +13,7 @@ check=out/(stem+'-Source.zip')
 dest=out/(stem+'.html')
 if dest.exists() or check.exists(): raise RuntimeError('Use a fresh edition for each checkpoint')
 files=[Path('README.md'),Path('DEVELOPMENT.md'),Path('checkpoint.py'),html]
-for sub in ['work/src','work/materials','work/testdata','work/film']:
+for sub in ['work/src','work/samples','work/materials','work/testdata','work/film']:
  files.extend(p for p in Path(sub).rglob('*') if p.is_file())
 files.extend(p for p in Path('work').glob('*') if p.suffix in ('.cjs','.js','.cpp','.ps1','.py','.md','.glsl') and p.is_file())
 for pattern in ['*.md','*.txt','*.json']:

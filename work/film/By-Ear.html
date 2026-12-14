@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>By Ear • King’s Landing</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#30241f;--rust:#a23223;--stock:#f3edda;--key:#a39a7e;--line:#72604852;--side:clamp(335px,28vw,505px)}
+body{margin:0;background:#11181b;color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button,input,a{color:inherit;cursor:pointer;touch-action:manipulation}
+button{font:inherit;padding:0;border:0;background:none}
+svg{display:block;width:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+button:hover,a:hover{color:var(--rust)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+body,main{min-height:100vh;min-height:100dvh}
+main{display:grid;grid-template-columns:var(--side) 1fr}
+aside{position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,6.3vh,80px) clamp(25px,2.55vw,55px) clamp(21px,4.8vh,62px);background:linear-gradient(90deg,#0000 96%,#ac7a361a 100%),radial-gradient(85% 90% at 36% 28%,#fbf6e9,var(--stock));box-shadow:8px 0 36px #0002;z-index:1}
+#city,.small,#caption,footer,#flip{font:600 clamp(10px,.75vw,13px)/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+#city{display:flex;align-items:center;justify-content:space-between;letter-spacing:.29em;color:var(--rust)}
+#engraving{width:27%;max-width:111px;height:auto;stroke:none;fill:currentColor}
+h1{margin:2.5vh 0 1.35vh;font-size:clamp(66px,6.65vw,123px);font-weight:400;letter-spacing:-.054em;font-style:italic;line-height:1}
+#subtitle{font-size:clamp(15px,1.19vw,21px);font-style:italic;margin:0;color:#695243;line-height:1.5}
+nav{border-top:1px solid #76634eaa;border-bottom:1px solid #76634eaa;padding:4px 0;margin:4.1vh 0}
+.song{display:grid;grid-template-columns:1.45em 1fr auto;text-align:left;align-items:center;gap:.35em;width:100%;font-size:clamp(16px,1.26vw,23px);letter-spacing:-.018em;line-height:1.25;padding:clamp(10px,1.68vh,28px) 0}
+.song+.song{border-top:1px solid var(--line)}
+.song[aria-current=true]{color:var(--rust)}
+.song[aria-current=true] .title{font-style:italic}
+.song .roman,.song time{font:normal .67em/1 Georgia,serif;color:#87745f;letter-spacing:.035em}
+.song[aria-current=true] time,.song[aria-current=true] .roman{color:inherit}
+.song[aria-current=true] .roman:before{content:"";display:inline-block;height:5px;width:5px;background:var(--rust);transform:rotate(45deg);position:absolute;margin-left:-12px;margin-top:.27em}
+footer{border-top:3px double var(--line);padding-top:17px;display:flex;justify-content:space-between;color:#725745;letter-spacing:.12em;gap:10px}
+#scene{position:relative;display:flex;flex-direction:column;justify-content:space-between;color:#fff6e7;isolation:isolate;min-width:0;overflow:hidden;padding:clamp(21px,4.5vh,60px) clamp(32px,4.4vw,99px) clamp(33px,5.4vh,115px);--rust:#ffda96}
+#view{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+#scene:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(#050e1766,transparent 21%,transparent 47%,#0b0f13cf 85%,#0b1015f7)}
+#flip{display:flex;align-items:center;justify-content:end;gap:4px;color:#fff9e9;text-shadow:0 1px 5px #0009}
+#flip span{margin-right:10px;letter-spacing:.21em}
+.icon{display:grid;place-items:center;height:40px;width:40px;flex:none}
+#open{margin-left:10px}
+#poem{margin-top:auto;padding-top:8vh;text-shadow:0 1px 12px #0c0b08b0}
+#caption{display:flex;gap:13px;align-items:center;letter-spacing:.23em;color:#fbd594}
+#caption:before{content:"";width:36px;height:1px;background:#fbd594}
+h2{font:400 clamp(36px,3.9vw,80px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:13px 0}
+#notes{font-size:clamp(16px,1.25vw,23px);line-height:1.5;max-width:34em;min-height:3em;margin:0 0 clamp(18px,4.2vh,58px);text-wrap:pretty}
+#deck{border-top:1px solid #f5ebda6b;display:flex;align-items:center;gap:13px;padding-top:clamp(16px,2.9vh,46px)}
+#play{background:var(--stock);color:#20262d;border-radius:50%;height:54px;width:54px}
+#play:hover{background:#fbd594}
+#play svg{width:24px;fill:currentColor;stroke:none}
+#deck time{font:13px/1 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+#deck time:first-of-type{margin-left:1.2vw}
+#position{flex:1;min-width:35px;accent-color:#ffdaa0;height:20px;margin:0;appearance:none;background:linear-gradient(to right,#fbd594 var(--percent,0%),#f3edd85e var(--percent,0%)) center / 100% 2px no-repeat}
+#position::-webkit-slider-thumb{appearance:none;width:10px;height:10px;border-radius:50%;background:#ffedc6}
+#position::-moz-range-thumb{width:10px;height:10px;border:0;background:#ffedc6}
+#mute{margin-left:1.2vw}
+#message{margin:0 0 10px;color:#ffdc97}
+[hidden]{display:none!important}
+@media(max-height:640px) and (min-width:821px){aside{padding-top:17px;padding-bottom:14px}h1{font-size:55px;margin:1vh 0}.song{padding:9px 0}nav{margin:22px 0}#poem{padding-top:0}#notes{margin-bottom:13px}}
+@media(max-width:1020px){#deck{gap:6px}#play{width:46px;height:46px}#scene{padding-left:22px;padding-right:22px}}
+@media(max-width:820px){main{display:flex;flex-direction:column}aside{display:contents}header{display:flex;align-items:center;gap:20px;padding:13px 5.5vw;background:var(--stock)}#city{gap:12px;font-size:10px;letter-spacing:.14em}#engraving{width:53px}h1{font-size:35px;margin:0 0 0 auto;letter-spacing:-.046em}#subtitle{display:none}nav,footer{padding:4px 5.5vw;margin:0;border:none;background:var(--stock)}nav{order:1}.song{padding:14px 0;font-size:18px}footer{order:2;padding-block:15px 19px}#scene{min-height:clamp(430px,68svh,758px);padding:15px 5.5vw 21px}#scene:before{background:linear-gradient(#06132166,transparent 32%,#091019de 76%,#0d1117fb)}#notes{min-height:4.5em;margin-bottom:15px}#flip{font-size:10px}#caption{font-size:9px}#deck{gap:5px}#deck .icon:not(#play){width:28px}#deck time{font-size:11px}#mute{margin-left:3px}#play{width:43px;height:43px}}
+@media(prefers-reduced-motion:no-preference){#view{animation:develop .6s ease-out}@keyframes develop{from{opacity:.45}}}
+</style>
+<main>
+<aside>
+<header>
+<div id="city">King’s Landing
+<svg id="engraving" aria-hidden="true" viewBox="0 0 113 50">
+<path d="M0 29Q20 13 46 20Q54 20 63 13Q82 1 113 0L92 6L102 6L84 11L90 11Q72 15 61 26L75 28L62 30Q54 38 41 35L27 42L33 34L22 34L40 28Q30 20 0 29Z"/>
+<path d="M5 38q9-6 20-1q-12-1-20 1M61 35q16-4 36-2q-14 0-36 2M33 46q13-4 31-2zM85 42q9-3 19-1z"/>
+</svg></div>
+<h1>By Ear</h1>
+<p id="subtitle">Eight pieces from the city</p>
+</header>
+<nav id="list" aria-label="Music"></nav>
+<footer><span>Stereo &nbsp; · &nbsp; 44.1 kHz</span><a href="By Ear/By Ear.m3u8" download>Playlist</a></footer>
+</aside>
+<section id="scene" aria-label="Music player">
+<img id="view" alt="">
+<div id="flip"><span id="plate">Plate 01 / 18</span>
+<button class="icon" aria-label="Previous photograph" id="backPhoto"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+<button class="icon" aria-label="Next photograph" id="nextPhoto"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+<a target="_blank" rel="noopener" class="icon" aria-label="Open the full-size photograph" title="View at 2560 × 1440" id="open"><svg viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></svg></a>
+</div>
+<div id="poem" aria-live="polite">
+<div id="caption"></div><h2 id="songTitle"></h2><p id="notes"></p>
+<p id="message" hidden>Extract the entire folder, then reopen By-Ear.html in a browser with FLAC playback.</p>
+</div>
+<div id="deck">
+<button class="icon" id="prev" aria-label="Previous piece"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5 8 12l11 7z"/></svg></button>
+<button class="icon" id="play" aria-label="Play"><svg viewBox="0 0 24 24"><path id="playIcon" d="M6 3v18l15-9z"/></svg></button>
+<button class="icon" id="next" aria-label="Next piece"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7z"/></svg></button>
+<time id="elapsed">0:00</time><input type="range" min="0" max="1000" value="0" id="position" aria-label="Playback position"><time id="duration"></time>
+<button class="icon" id="mute" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9z"/><path id="waves" d="M16 9q2 3 0 6m3-9q4 6 0 12"/></svg></button>
+</div>
+<audio preload="metadata" id="audio"></audio>
+</section></main>
+<script>
+
+'use strict';
+const $=key=>document.getElementById(key);
+const snd=$('audio'),trackList=[
+ ['Barrows at the Quay','Fishmonger’s Square',34.74,[1,2,3,4],'The strings pick out three rising notes, A, C and D. Listen for the recorder taking them up over the steady beat of the drum.'],
+ ['Tansy in Seven','The Gilded Gull',32.92,[6,5],'Count two, two, three. In the inn, walk a circle around Tansy and listen for the plucked strings moving from one ear to the other.'],
+ ['The Last Door','The Great Hall',62.94,[7,8],'The cellos stretch the tune over eight beats. From the gallery, look up through the rafters for the ribs of the animal that used to swim in the bay.'],
+ ['Below the Dais','Beneath Flea Bottom',32.95,[9,10],'Two low notes start the piece. The upper voice waits a full two bars, enough time to hear the water against the piers.'],
+ ['Five in the Garden','The Godswood',39.81,[13,14],'The string player counts in fives. At the halfway mark the recorder picks up the tune and leaves a little room at the end of each long note for breath.'],
+ ['The Crossing','Blackwater Bay',48.52,[11,12],'The bowed strings play the first half. On the return trip the melody moves up to the recorder. Look back towards the cliffs for the calf.'],
+ ['When the River Goes White','The Long Pier',15.82,[15,3],'In fog, the boatman would whistle for the way back to the landing. Here the people who answered him put their parts together.'],
+ ['The Bronze Gate','The Dragon Steps',65.6,[16,17,18],'Listen for the three notes of the whistle in the low strings. Two roads meet above the fountains. At the last stair the players take a breath together.']
+];
+const photos=['Opening the stalls','Thin air','Over the awning','The spice stall','The Gilded Gull','Tansy','The Great Hall','The last door','Water under the city','A late swimmer','Mother','Calf','The Godswood','The Summer Nursery','The Long Pier','The Dragon Steps','The Bronze Gate','The throne'];
+const alt=['A crowded street leading to the market fountain','A bird among bunting above the stalls','Late rain under red and green canvas','Powders heaped in bowls under an awning','Three women in a warm tavern','Tansy plays beside the open door','The broad carpet and hammerbeam roof','The rose window behind the throne','Gold piers above the reservoir','Blue water under the vaults','The great whale breaching','Her calf in the spray','A visitor beside the great tree of the Godswood','The orchard over the trees','The pier looking out to sea','The fountains on the hillside','The road into the Red Keep','The far end of the Great Hall'];
+const roman=['I','II','III','IV','V','VI','VII','VIII'];
+const pad=n=>String(n).padStart(2,'0'),clock=t=>Math.floor(t/60)+':'+pad(Math.floor(t%60));
+let which=0,plate=1,locked=false;
+const items=trackList.map(([name,place,length],i)=>{
+ let button=document.createElement('button');
+ button.type='button';button.className='song';button.innerHTML='<span class="roman">'+roman[i]+'</span><span class="title">'+name+'</span><time>'+clock(Math.round(length))+'</time>';
+ button.onclick=()=>{if(which===i)toggle();else choose(i,true)};
+ $('list').appendChild(button);return button
+});
+function picture(n){
+ plate=((n-1+photos.length)%photos.length)+1;
+ let file='Plates/'+pad(plate)+' '+photos[plate-1]+'.png';
+ $('view').src=file;$('view').alt=alt[plate-1];$('open').href=file;
+ $('plate').textContent='Plate '+pad(plate)+' / '+photos.length
+}
+function clockFace(){
+ const d=Number.isFinite(snd.duration)?snd.duration:trackList[which][2];
+ const ct=snd.currentTime||0,t=Math.min(1,ct/d);
+ $('duration').textContent=clock(Math.round(d));
+ $('elapsed').textContent=clock(ct);
+ $('position').value=Math.round(1000*t);
+ $('position').style.setProperty('--percent',100*t+'%');
+ $('position').setAttribute('aria-valuetext',clock(ct)+' of '+clock(Math.round(d)));
+ let set=trackList[which][3],want=set[Math.min(set.length-1,Math.floor(t*set.length))];
+ if(!locked&&want!==plate)picture(want)
+}
+function state(){
+ $('play').setAttribute('aria-label',snd.paused?'Play':'Pause');
+ $('playIcon').setAttribute('d',snd.paused?'M6 3v18l15-9z':'M5 3h5v18H5z M14 3h5v18h-5z')
+}
+function showError(){$('message').hidden=false}
+function go(){$('message').hidden=true;snd.play().catch(e=>{if(e.name!=='AbortError')showError()})}
+function toggle(){if(snd.paused)go();else snd.pause()}
+function choose(idx,play){
+ which=(idx+trackList.length)%trackList.length;
+ const [name,place,dur,shots,text]=trackList[which];
+ items.forEach((el,i)=>el.setAttribute('aria-current',i===which?'true':'false'));
+ $('songTitle').textContent=name;
+ $('caption').textContent=roman[which]+'   ·   '+place;
+ $('notes').textContent=text;
+ $('message').hidden=true;
+ locked=false;picture(shots[0]);
+ snd.src='By Ear/'+pad(which+1)+' '+name+'.flac';
+ snd.load();state();clockFace();if(play)go()
+}
+$('play').onclick=toggle;
+$('position').oninput=e=>{
+ if(Number.isFinite(snd.duration))snd.currentTime=snd.duration*Number(e.target.value)/1000;
+ clockFace()
+};
+$('mute').onclick=()=>{
+ snd.muted=!snd.muted;
+ $('mute').setAttribute('aria-label',snd.muted?'Unmute':'Mute');
+ $('waves').setAttribute('d',snd.muted?'M17 10l5 5m-5 0 5-5':'M16 9q2 3 0 6m3-9q4 6 0 12')
+};
+$('next').onclick=()=>choose(which+1,true);
+$('prev').onclick=()=>choose(which-1,true);
+$('nextPhoto').onclick=()=>{locked=true;picture(plate+1)};
+$('backPhoto').onclick=()=>{locked=true;picture(plate-1)};
+snd.onplay=snd.onpause=state;
+snd.ontimeupdate=snd.onloadedmetadata=clockFace;
+snd.onended=()=>{if(which+1<trackList.length)choose(which+1,true);else state()};
+snd.onerror=showError;
+document.onkeydown=e=>{
+ if(e.target.closest('a,button,input')||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.code==='ArrowLeft')choose(which-1,true);
+ if(e.code==='ArrowRight')choose(which+1,true)
+};
+choose(0,false);
+</script></html>

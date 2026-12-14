@@ -1,4 +1,4 @@
-# King's Landing · The Thread of Gold
+# King's Landing · By Ear
 
 ## Portraits
 
@@ -75,3 +75,13 @@ What Merlon saw. Enter the Tower of the Hand and look down at the carved city on
 One last story in the Queen’s Ballroom. Speak to Lady Cerys by the window. Choose a bow, add a flourish, watch the other dancers follow and ask Adel what she thought of it. See reverence.js, test-measure.js and test-wrongbow.js. Eight sets of figures, 9,552 checks and both endings passed. Q is the stationary view. Escape returns the player and cast to their marks. The dance lasts 26.5 seconds.
 
 The final portrait pass reshaped sockets, upper cheeks and lids, added narrow lashes and a wet eye margin and softened the abrupt bands on the brow by taking centred derivatives across the nonuniform face mesh. More expressive pauses during dialogue and corrected gown waists. The isolated worker comparison passed for the 16 reference rigs. The full browser playthrough caught Olyvar offering a new conversation before a delivery. Active deliveries and completed kitchen orders now take priority. The whole playthrough and reload passed on repeat. The printshop kept 20 images and produced all five sets again. The last all-settings test returned to Balanced after Ultra. The nine-site 1440p timings are in QA.md.
+
+## By Ear
+
+Four audio banks hold 130 indexed clips. The source register is in work/samples/SOURCES.json. The game still builds using only Node. See SOUND.md and work/film/FOLIO.md for recording instructions.
+
+The camera listener follows nearby residents, musicians, skiffs and animals. The room sends use separate stereo impulse responses for wood and stone. The rain survey reads the city geometry during upload. The pause book includes mix controls and live meters. The new whistle story in Fishmonger's Square remembers progress. Existing saves retain the same resident IDs, home locations and atlas entries.
+
+## The Bronze Gate
+
+The new score in work/src/bronze.js uses the two road lines in causeways.js. The market approach starts with picked strings, while the King's Way starts with short cello strokes. Continuing through the court carries the music into the Great Hall. Flying over the streets, visiting the vaults below or travelling directly to the hall keeps the normal local score. The conductor and the album share scoreNote and klBar. This cue is track eight of the optional recording set.

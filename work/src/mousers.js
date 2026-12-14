@@ -96,6 +96,7 @@ function walkCats(dt){
 }
 function mew(c){
  if(!ac||!prefs.audio)return;
+ if(clipSound('cat'+(c.id%4),.354,{out:ear?.field,pt:[c.x,c.y+.35,c.z],range:11,rate:.93+.14*hash(c.id,565)}))return;
  let t=ac.currentTime,hz=495+103*sin(c.f);
  tone(hz*.78,t,.143,.056,'triangle',hz*1.121,.061);
  tone(hz*1.124,t+.116,.372,.048,'triangle',hz*.732,.077);

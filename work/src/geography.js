@@ -193,7 +193,7 @@ function slide(x,y,z,r=.29){
  return [x,z]
 }
 function floorslab(x,y,z,w,d,col=WHITE,m=FLAGS,depth=.26,mask=false){
- box(x,y-depth,z,w,depth,d,col,m,1,0);return walkPlane(x,y,z,w,d,0,0,mask)
+ box(x,y-depth,z,w,depth,d,col,m,1,0);let o=walkPlane(x,y,z,w,d,0,0,mask);o.tread=m;return o
 }
 function steps(x,y,z,w,len,rise,n,col=WHITE,m=FLAGS,rail=false,mask=false){
  // Ascends towards local -Z.
@@ -203,7 +203,7 @@ function steps(x,y,z,w,len,rise,n,col=WHITE,m=FLAGS,rail=false,mask=false){
   box(x,y-.18,t,w,h*(i+1)+.18,d+.01,col,m,.75,46);
   if(rail)box(x,y+h*(i+1)-.078,t+d*.5,w+.05,.08,.12,ivory,STONE)
  }
- walkPlane(x,y+rise-h*.2,z,w,len,-rise+h*.6,0,mask);
+ walkPlane(x,y+rise-h*.2,z,w,len,-rise+h*.6,0,mask).tread=m;
  if(rail)eachSide(s=>{
   let X=x+s*(w/2+.09);
   for(let i=0;i<=n;i+=3){let t=z+len*.5-i*d;box(X,y+h*i-.2,t,.29,1.23,.29,col,m);solid(X,y+i*h-.35,t,.39,1.37,d*3)}

@@ -1,12 +1,19 @@
 # King's Landing
 
-## The Thread of Gold
+## By Ear
 
 Open `index.html` (or `outputs/Kings-Landing.html` after a local build) in a recent desktop version of Edge or Chrome with WebGL 2 and hardware acceleration. Allow a few seconds for the browser to build the city. The game is a single file and runs offline. A browser download or file preview may need to finish before you can open it locally.
 
 Use the Graphics menu on the title screen to choose Ultra on a 1440p gaming PC. Balanced is the first-run default. Press P for the resolution, recent frame rate and extra options. Adaptive resolution can lower the internal size when the GPU is busy. Turn it off for a fixed 2560 × 1440 canvas in a full-screen 1440p viewport at 100% browser zoom. Use High, Balanced or Light if you need smoother motion. Select a different quality level in the same menu at any time.
 
-To bring a journey from City of Bells, open the previous file in the browser you played it in. Use J, Saves and the download option. Open this edition, enter the city, choose J and Saves again and select the JSON. Review the preview and restore the journey. Select Continue after the reload. Keep your downloaded JSON until you have checked the result. The two HTML files may have separate browser storage.
+To bring a journey from The Thread of Gold or City of Bells, open the previous file in the browser you played it in. Use J, Saves and the download option. Open this edition, enter the city, choose J and Saves again and select the JSON. Review the preview and restore the journey. Select Continue after the reload. Keep your downloaded JSON until you have checked the result. The two HTML files may have separate browser storage.
+
+## Listening
+
+- Press U at the fish stalls in Fishmonger’s Square. Follow the answer, face the person and use E to talk. The journal remembers how much of the tune you learned.
+- Try The Dragon Steps and The Five Ways in the atlas. The Bronze Gate begins differently on each road. Follow the stairs straight ahead past the gate. To hear the Great Hall’s own music instead, travel directly there.
+- Open Sound mix in the pause book. Try Hear a step on the carpet and on the stone beside it. Whistle directions appear automatically when muted.
+- See [Sound in the city](SOUND.md) for more listening spots and recording credits.
 
 ## A first evening
 
@@ -83,6 +90,7 @@ Tell Una or her father what you saw. You can watch for the reply from either end
 | K | Camera mode. Move with WASD, Space and C. Click a subject to focus. Enter saves a PNG. K or Esc returns. |
 | T, L | Change the hour, toggle your hand lantern |
 | O | Change the weather between clear skies, sea mist and rain |
+| U | Whistle and listen for an answer |
 | H, B | Hide the interface, toggle audio |
 | R | Return to a safe foothold, or leave a skiff |
 | P or ? | Pause, controls, sensitivity, graphics and sound |

@@ -200,3 +200,18 @@ This sample used the Windows development computer's Intel integrated graphics in
 | The Last Course | 48.85 | 51.80 |
 
 A second pass with the all flag changed detail in sequence from Light through Ultra, then back to Balanced. It checked the render target dimensions, resources, graphics errors and saved preference at each change. Both runs passed.
+
+## When the River Goes White
+
+The results below cover the audio edition. The older graphics and navigation notes above describe earlier revisions.
+
+- The final route audit passed. It checked 2,826 furnished rooms, 144 passage pairs, riding, the carrier, street routes, rooftops, the kitchen and gaol route and other prior interactions. No mandatory jumps. The acoustic survey identified all 881 houses and found no invalid atlas locations. The static rain grid held 414,748 hard, 13,477 cloth and 23,777 foliage cells in the CPU survey. Measurements vary with the submitted mesh set.
+- The browser playthrough passed walking, the atlas, court, the courier story, sailing, portable saves, harp, movement modes, livestock, procession, wedding, photography, dream flight, weather, the control book and return to title. The simulated session used a dedicated Edge profile and ended with a running audio context and no WebGL errors.
+- The live audio test used a 48 kHz context. Four recording banks decoded, all three whistle conversations advanced, the compass updated after a 180-degree turn, the mixer restored defaults and released its analysers, and save validation, browser storage and B toggling passed. Re-importing a portable save from The Thread of Gold retained all 1,158 resident IDs and names, 101 atlas entries and 881 house centres.
+- A separate 44.1 kHz offline test rendered 320 seconds in ten stereo takes through the game’s audio graph. It used scripted moves and camera positions at twelve updates per second. The highest absolute sample in this set at master 52% was 0.723. The mute portion read zero on both channels. The wall hit measured 4.44 m on an 8.05 m ray. The open door ray reached its target at 3.54 m. A 45 ms strike onset measured −38.23 and −16.18 dBFS RMS left and right. After turning, it measured −16.30 and −38.99. The tail from 350 to 900 ms was within 1.21 dB across channels. The wet crossing measured clear, canvas, clear. The walking take registered flagstones, boards, carpet, boards, flagstones and indoor timber in sequence.
+- The MP3s were decoded after encoding. The 61-second comparison measured −19.00 LUFS integrated on each 30-second half. The 102.25-second stereo tour measured −20.83 LUFS and −1.71 dBTP. Both files contain only sound captured from the respective games with gain changes, fades and editing.
+- The checks do not measure the user’s RTX 4060, physical listening equipment, mobile Safari, stereo perception by a listener or full hardware latency. Some outdoor material and wall tests approximate the visual mesh. Voices are ambient and dialogue is written.
+
+## The Bronze Gate
+
+The route and acoustic tests passed with 356 additional checks along the two approaches and through the court. A 69-second browser recording followed the player from The Dragon Steps into the Great Hall. All 24 bars played, the player reached x=218 and the cue handed off to the palace score. The test recorded 975 events with a peak of 0.403 at 52% master. Run ./work/listen.ps1 -Scenes gate to repeat it.

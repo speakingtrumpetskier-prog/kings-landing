@@ -97,8 +97,15 @@ function startSong(custom){
  const song=custom?unlocks.air:[[0,0],[.43,2],[.86,4],[1.29,7],[1.93,5],[2.13,4],[2.58,3],[3.44,1],[3.88,2],[4.31,4],[4.74,1],[5.17,0]];
  resumeGame();
  if(ac&&prefs.audio){
+  ear.rest=ac.currentTime+song.at(-1)[0]+1.7;
   for(let [t,i] of song){
    let at=ac.currentTime+.05+t,k=courses[i];
+   if(prefs.music&&ear.buf.players){
+    playedNote('guitar',k,at,.941,.49,-.43,ear.live);
+    playedNote('viol',k-12,at+.03,1.24,.218,.36,ear.live);
+    if(!custom&&t!==2.13)playedNote('recorder',k+12,at+.022,.391,.108,.069,ear.live);
+    continue
+   }
    pluck(k,at,.261,1.22,soundSpace);
    let hz=440*pow(2,(k-69)/12);tone(hz,at,.581,.064,'triangle',hz,.073);
    tone(hz*.5,at,.816,.079,'sine',hz*.499,.173)
