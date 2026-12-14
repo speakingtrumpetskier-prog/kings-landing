@@ -173,7 +173,9 @@ function begin(k,testing=false){
  if(openingOverride>=0)quality=openingOverride;
  if(k==='continue'&&hasSave){} 
  else if(k==='fly'){posAt(-29,36,256,54*DEG,-8*DEG,true);player.last=[-15,3,171,0,0]}
- else visitSite(bySite(k==='keep'?'The Red Keep':'Fishmonger’s Square'));
+ else if(k==='keep')visitSite(bySite('The Red Keep'));
+ // Look inland along the open deck. Leave the atlas landing facing the skiff.
+ else visitSite({...bySite('The Long Pier'),z:241.5,yaw:0,pitch:.081});
  targetSite=null;showHud=true;
  if(hasSave&&k==='continue'&&printActive())followPress(printActive(),true);else if(hasSave)followPress(null);
  startEpoch=performance.now()||1;day=day%4;hintAt=time+8.56;zoneAt=time+3;setMode('walk',!testing);updateHUD(true);

@@ -1,5 +1,6 @@
 King’s Landing  /  By Ear
-Release build SHA-256  815d0f7c6ee01e1b43ce9deca682fbe85a7c4bb4c1e020bf7571c1561c744f4c
+Release build SHA-256  a32c93ca8bd3ab43573ab557e31e806ff2d9af16dd64f086d923b2771042d5f9
+Long Pier arrival and walk to Fishmonger’s Square passed in the browser. The full route log below is from the preceding By Ear release.
 
 node work/audit.cjs grid full directory
 

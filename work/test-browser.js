@@ -37,7 +37,7 @@
    check(cash()===76&&unlocks.fed===2,'All title entrances keep progress');
    check(gl.getError()===gl.NO_ERROR,'No WebGL errors after reload')
   }else{
-   $('[data-play="city"]').click();paint();check(mode==='walk'&&district(player.x,player.z)===sites[7].name,'Title → market');
+   $('[data-play="city"]').click();paint();check(mode==='walk'&&dd(player.x,player.z,-15,241.5)<.1&&player.yaw===0,'Title to Long Pier facing River Gate');
    let old=player.z;
    window.dispatchEvent(new KeyboardEvent('keydown',{code:'KeyW'}));for(let j=0;j<24;j++)advance(1/60);key('KeyW');
    check(player.z<old-1,'Walk using W');

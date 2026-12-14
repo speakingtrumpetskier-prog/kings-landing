@@ -22,6 +22,11 @@ if(flags.includes('mixer')||flags.includes('settings')){
  if(flags.includes('mixer')){$('#openMix').click();pass('monitoring',listeningPage);showMix();meterPaint()}
  $('#blink').style.animation='none';return
 }
+pass('Long Pier arrival',dd(player.x,player.z,-15,241.5)<.1&&player.yaw===0);
+keys.add('KeyW');
+for(let i=0;i<1012;i++)advance(1/60);
+keys.clear();paint();
+pass('Pier to market on foot',dd(player.x,player.z,-15,171.36)<1);
 if(flags.includes('idle')){time+=14;paint();pass('Market welcome',riverHailed);$('#blink').style.animation='none';return}
 prefs.bearings=true;
 key('KeyU');paint();

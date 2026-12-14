@@ -16,6 +16,8 @@ In Fishmonger’s Square, press U to whistle. Turn toward the answer, approach t
 
 ## Playing
 
+Choose *Enter the city* to start on the Long Pier. Walk straight through the River Gate to reach Fishmonger’s Square. *Continue* returns you to your saved location.
+
 Use a desktop browser with WebGL 2 and hardware acceleration. Give the city a few seconds to load. To play offline, extract the ZIP and open `index.html` in Chrome or Edge.
 
 | Key | Action |
