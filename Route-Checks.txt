@@ -1,0 +1,74 @@
+King’s Landing  /  The Thread of Gold
+Release build SHA-256  eb68ae5a72993e16a9ed9576fd87f5fde04ebc2a7d1a1675e05b8e6b1e3899f9
+
+node work/audit.cjs grid full directory
+
+layout 0.374s
+landmarks 5.604s
+geometry 7.292s
+{
+  homes: 881,
+  residents: 1158,
+  walkers: 512,
+  sites: 101,
+  portals: 118,
+  objects: 150,
+  lights: 1686,
+  streets: 39
+}
+occupants inside obstacles []
+Jump rise, run (m) 0.5582526041666667 3.7715208333333337 required jumps: 0
+501 residents displaced after 36s
+walk 10.836s
+Reachable ground area 292992.75
+Home centres disconnected 0 []
+grid 12.223s
+Walked city walls in both directions 1479 m 39 watchtowers
+Neighbour introductions 2073 stories 24
+Door and street walks 920 issues 0
+Upper floors 16 approaches 288
+Ship routes 40
+Dragonpit lair walks 160 0 []
+Passage pairs walked 144
+Atlas walks 202
+item total 150 failed 0 []
+way total 118 failed 0 []
+person total 265 failed 0 []
+Sea stair and docking approaches 11
+Furnished rooms checked 2826
+122 roofs 0 errors []
+Watch 0 0 at home 512 on routes
+Watch 1 275 at home 343 on routes
+Watch 2 666 at home 184 on routes
+Watch 3 64 at home 473 on routes
+Watch 0 0 at home 512 on routes
+ride complete 7 94 93.85555555554858 errors []
+Followed ten paths on foot
+Outer curtain wall 18 walks 599 m total and 21 spiral landings
+Raven flight 859 positions 0 contacts []
+Procession: 1094 camera positions, 2188 footsteps checked
+Dragon flight 6430 positions 220450 roof checks, minimum margin 2.62 m, altitude range 39 150
+Gilt Carp 311 m, 47052 performer positions
+full 44.669s
+Drowned Bell & Sevenpenny Sea 3038 helm positions, 0 contacts
+Loft stairs 7 and clearance samples with low bone vertices 0
+via gallery 226
+via gallery 1
+via gallery 1
+via gallery 226
+The Arbor 12 rides 4012 steps 0 issues
+Grey backs 1920 pairs, 3150 dive checks, 870452 deformed vertices, 35 outings, 61838 helm positions. Closest approach 16.24 nearest skin to calf centre 7.81
+Character sample 198 outfits and levels, 2990734 vertices, 4516737 triangles, 7920 feet, heel/toe envelope [ '0.001', '0.127' ]
+Speech envelopes 6006 gaze and brow poses 6006
+Shopping 183 sales, minimum gap 0.890 top speed 1.396 obstructions 0
+Introductions 66 road encounters, spacing 1.19 1.44 late departures 0
+Awnings 0.232 edge posts 0.144 bunting 2.024 headroom 1.826
+Tails Up 12 wins 10065 ball steps 12 retries
+Casting yard 110 directions, 1512 tread positions, 345 mounted clearances. Lowest solid overhead 19.46 m. Four starling sequences and interruptions
+Kitchen and gaol walk through both floors and return.
+Dyers court, 2188 swatches. Frame, interruptions and save passed.
+Walks checked, 20 distinct stops, 1150 m of routes
+Night gardener, 8 flights, 8330 samples, two manual routes. Min eye gap 1.015 flower radii. Top speed 2.036 m/s. Mesh samples 13412
+Merlon, 881 roofs, 16 curtain sections, 1550 camera checks, all five registered cuts
+The wrong bow 8 figures 9552 frames, spacing 0.992 camera 0.992 angular speed 1.61
+Passed

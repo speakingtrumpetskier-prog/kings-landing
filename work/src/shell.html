@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="theme-color" content="#161d20"><title>King’s Landing · The Thread of Gold</title><style>/*STYLE*/</style></head>
+<body><canvas id="world" tabindex="0" aria-label="King’s Landing, three-dimensional walking tour"></canvas>
+<div id="load"><span>THE CROWNLANDS</span><h1>King’s Landing</h1><div id="rail"><div></div></div><p>Raising the city walls</p></div>
+<div id="ui"></div><pre id="fault" hidden></pre>
+<script>
+function report(error){let d=document.getElementById('fault');d.hidden=false;d.textContent=String(error?.stack||error);document.getElementById("load").style.display="none"}
+onerror=(m,u,l,c,e)=>report(e||m+' '+l+' '+c);onunhandledrejection=e=>report(e.reason);
+</script>
+<script>/*BUNDLE*/</script></body></html>
